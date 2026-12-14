@@ -28,3 +28,4 @@ else()
 endif()
 
 target_include_directories(jitsuen_tests INTERFACE ${PROJECT_SOURCE_DIR}/test ${PROJECT_SOURCE_DIR}/include)
+target_link_libraries(jitsuen_tests INTERFACE tts::tts)

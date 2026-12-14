@@ -6,3 +6,4 @@
 copa_setup_test_targets()
 
 copa_glob_unit(QUIET PATTERN "unit/*.cpp" INTERFACE jitsuen_tests)
+copa_glob_unit(QUIET PATTERN "doc/*/*.cpp" INTERFACE jitsuen_tests)

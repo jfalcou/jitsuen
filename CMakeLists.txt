@@ -33,10 +33,10 @@ copa_add_option(JITSUEN_EXTERNAL_DEPENDENCIES "Take dependencies from the enviro
                 LABEL "External dependencies")
 
 if(JITSUEN_BUILD_TEST)
-  include(${PROJECT_SOURCE_DIR}/cmake/compiler.cmake)
-
   ## Where a package declared in dependencies.cmake is fetched: the option exists here and not before.
-  ## jitsuen_get_package(TTS)
+  jitsuen_get_package(TTS)
+
+  include(${PROJECT_SOURCE_DIR}/cmake/compiler.cmake)
 endif()
 
 ##======================================================================================================================

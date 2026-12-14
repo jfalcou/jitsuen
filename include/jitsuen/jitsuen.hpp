@@ -7,6 +7,7 @@
 //======================================================================================================================
 #pragma once
 
+#include <jitsuen/kernel.hpp>
 #include <string_view>
 
 //! @brief Root namespace for JITSUEN
