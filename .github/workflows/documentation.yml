@@ -1,0 +1,26 @@
+##======================================================================================================================
+##  JITSUEN - Just In Time For The Show
+##  Copyright : JITSUEN Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
+##======================================================================================================================
+name: JITSUEN Documentation Generation
+on:
+  push:
+    branches:
+      - main
+  ## Builds nothing to deploy here: it reports what Doxygen said while generating the pages.
+  pull_request:
+    branches:
+      - main
+  ## Rebuilds and redeploys the published site without a commit, for when a push skipped this workflow.
+  workflow_dispatch:
+
+jobs:
+  documentation:
+    permissions:
+      contents: write
+    uses: jfalcou/copacabana/.github/workflows/documentation.yml@a81599892878fef52e6e94b2ee3d40e8907edd80
+    with:
+      project: jitsuen
+      coverage: true
+      image: ghcr.io/jfalcou/compilers:doc-v1

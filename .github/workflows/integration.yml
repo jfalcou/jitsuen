@@ -1,0 +1,59 @@
+##======================================================================================================================
+##  JITSUEN - Just In Time For The Show
+##  Copyright : JITSUEN Project Contributors
+##  SPDX-License-Identifier: BSL-1.0
+##======================================================================================================================
+name: JITSUEN Integration Tests
+on:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: jitsuen-integration-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  integration:
+    uses: jfalcou/copacabana/.github/workflows/integration.yml@a81599892878fef52e6e94b2ee3d40e8907edd80
+    with:
+      project: jitsuen
+      cxx-compiler: clang++
+      cxx-flags: -std=c++20
+      image: ghcr.io/jfalcou/compilers:minimal-v1
+
+  ## The configure of a package manager: the dependencies taken from the environment, CPM never called.
+  external-dependencies:
+    name: Dependencies from the environment
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    container:
+      image: ghcr.io/jfalcou/compilers:minimal-v1
+
+    steps:
+      - name: Fetch current branch
+        uses: actions/checkout@v7
+
+      ## The pins of cmake/dependencies.cmake, so that this job and CPM read the same versions. A package declared
+      ## there is cloned at its pin and installed into deps/prefix, where find_package looks for it.
+      - name: Fetch copacabana at its pin
+        shell: bash
+        run: |
+          copa=$(sed -n 's/.*NAME COPACABANA.*GIT_TAG \([^ )]*\).*/\1/p' cmake/dependencies.cmake)
+          test -n "$copa"
+          git clone --quiet https://github.com/jfalcou/copacabana deps/copacabana
+          git -C deps/copacabana checkout --quiet "$copa"
+
+      ## No _deps directory afterwards: CPM ran nothing.
+      - name: Configure with the dependencies from the environment
+        shell: bash
+        run: |
+          cmake -S . -B build/external -G Ninja -DCMAKE_CXX_COMPILER=clang++ -DJITSUEN_EXTERNAL_DEPENDENCIES=ON \
+                -DCOPACABANA_SOURCE_DIR="$PWD/deps/copacabana" -DCMAKE_PREFIX_PATH="$PWD/deps/prefix"
+          test ! -d build/external/_deps
+
+      - name: Build and run the unit tests
+        shell: bash
+        run: |
+          cmake --build build/external --target jitsuen-test
+          ctest --test-dir build/external -j 2 --output-on-failure --no-tests=error --timeout 300
