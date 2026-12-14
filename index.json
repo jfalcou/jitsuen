@@ -1,0 +1,20 @@
+[
+ {
+  "branch": "main",
+  "cpu_us": 533838,
+  "date": "2026-12-14T20:59:28Z",
+  "link_cpu_us": 55342,
+  "link_peak_kib": 76576,
+  "links": 2,
+  "modules": {
+   "unit": {
+    "cpu_us": 533838,
+    "peak_kib": 131748,
+    "units": 2
+   }
+  },
+  "peak_kib": 131748,
+  "sha": "01ec8d304c91fc3d2b3e8083d1da61155d98d45a",
+  "units": 2
+ }
+]
