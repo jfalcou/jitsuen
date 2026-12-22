@@ -22,5 +22,6 @@ jobs:
     uses: jfalcou/copacabana/.github/workflows/documentation.yml@a81599892878fef52e6e94b2ee3d40e8907edd80
     with:
       project: jitsuen
+      min-parsed-files: 3
       coverage: true
       image: ghcr.io/jfalcou/compilers:doc-v1
