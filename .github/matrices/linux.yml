@@ -7,7 +7,8 @@
 ## an image tag, a script to source, a wrapper to run cmake through, args for the configure, and test: false when its
 ## executables are built for another machine.
 runs-on: ubuntu-latest
+build-targets: "jitsuen-test jitsuen-kernels"
 rows:
-  - { name: "gcc"          , preset: "gcc"             , image: "minimal-v1" }
-  - { name: "clang"        , preset: "clang"           , image: "minimal-v1" }
-  - { name: "gcc16"        , preset: "gcc"             , image: "minimal-v1", args: "-DCMAKE_CXX_COMPILER=g++-16" }
+  - { name: "gcc"  , preset: "gcc"  , image: "minimal-v1", args: "-DJITSUEN_BUILD_KERNELS=ON" }
+  - { name: "clang", preset: "clang", image: "minimal-v1", args: "-DJITSUEN_BUILD_KERNELS=ON" }
+  - { name: "gcc16", preset: "gcc"  , image: "minimal-v1", args: "-DCMAKE_CXX_COMPILER=g++-16 -DJITSUEN_BUILD_KERNELS=ON" }

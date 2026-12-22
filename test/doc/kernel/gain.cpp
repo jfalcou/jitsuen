@@ -33,7 +33,7 @@ namespace
       {"gain", 0., 4., 1.}
   };
   constexpr jsn::kernel gain_kernel =
-      {jsn::interface_version, "gain", "generic", gain_params, 1, apply_gain};
+      {jsn::interface_version, "gain", JSN_ISA, 1, gain_params, 1, apply_gain};
 }
 
 JSN_KERNEL(gain_kernel)

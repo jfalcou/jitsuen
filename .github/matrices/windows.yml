@@ -7,6 +7,7 @@
 ## an image tag, a script to source, a wrapper to run cmake through, args for the configure, and test: false when its
 ## executables are built for another machine.
 runs-on: windows-2022
+build-targets: "jitsuen-test jitsuen-kernels"
 rows:
-  - { name: "msvc"    , preset: "msvc"    }
-  - { name: "clang-cl", preset: "clangcl" }
+  - { name: "msvc"    , preset: "msvc"   , args: "-DJITSUEN_BUILD_KERNELS=ON" }
+  - { name: "clang-cl", preset: "clangcl", args: "-DJITSUEN_BUILD_KERNELS=ON" }
