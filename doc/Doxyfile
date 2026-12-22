@@ -9,6 +9,8 @@
 ##======================================================================================================================
 
 PROJECT_BRIEF          = "Just In Time For The Show"
+PROJECT_LOGO           = logo.svg
+PROJECT_ICON           = logo.svg
 
 ## What to read, and where the @include of a snippet looks for its file
 INPUT                  = ../include .

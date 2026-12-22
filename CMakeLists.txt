@@ -93,8 +93,9 @@ if(JITSUEN_BUILD_DOCUMENTATION)
     TARGET jitsuen-doxygen
     DESTINATION "${PROJECT_BINARY_DIR}/doc"
     GODBOLT_LIBRARIES jitsuen
-    COLOR_HUE 293
-    COLOR_SATURATION 40)
+    COLOR_HUE 177
+    COLOR_SATURATION 50
+    COLOR_LIGHTNESS 32)
 endif()
 
 ##======================================================================================================================

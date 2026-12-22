@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/jfalcou/jitsuen/refs/heads/main/doc/logo.svg" alt="JITSUEN logo: the turret of a television camera, a teal disc with four lenses" data-canonical-src="https://jfalcou.github.io/jitsuen/logo.svg" align="left" width="8%" height="8%" />
+
 # JITSUEN - Just In Time For The Show
 
 [![Release](https://img.shields.io/github/v/release/jfalcou/jitsuen?style=plastic&label=release)](https://github.com/jfalcou/jitsuen/releases/latest)
@@ -11,6 +13,8 @@
 a frame, displays the result, and times each call, so that two versions of an algorithm run one
 after the other on the same image in front of an audience. The frame comes from a camera, an image
 file, or a generator.
+
+<br clear="left"/>
 
 ![JITSUEN running the bilateral filter on a generated frame, with its source, kernel, parameter, and timing panels](https://raw.githubusercontent.com/jfalcou/jitsuen/refs/heads/main/doc/screenshot.png)
 
