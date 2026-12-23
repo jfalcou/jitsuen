@@ -24,6 +24,8 @@ copa_project_version(
 ## Options, each remembered for the summary below
 ##======================================================================================================================
 copa_add_option(JITSUEN_BUILD_TEST "Build tests for JITSUEN" ON LABEL "Unit tests")
+copa_add_option(JITSUEN_BUILD_KERNELS "Build the kernels of JITSUEN" OFF LABEL "Kernels")
+copa_add_option(JITSUEN_BUILD_APPLICATION "Build the application of JITSUEN" OFF LABEL "Application")
 copa_add_option(JITSUEN_BUILD_DOCUMENTATION "Build Doxygen for JITSUEN" OFF LABEL "Doxygen")
 copa_add_option(JITSUEN_ENABLE_SANITIZERS "Build tests with AddressSanitizer + UndefinedBehaviorSanitizer" OFF
                 LABEL "Sanitizers")
@@ -35,7 +37,9 @@ copa_add_option(JITSUEN_EXTERNAL_DEPENDENCIES "Take dependencies from the enviro
 if(JITSUEN_BUILD_TEST)
   ## Where a package declared in dependencies.cmake is fetched: the option exists here and not before.
   jitsuen_get_package(TTS)
+endif()
 
+if(JITSUEN_BUILD_TEST OR JITSUEN_BUILD_KERNELS OR JITSUEN_BUILD_APPLICATION)
   include(${PROJECT_SOURCE_DIR}/cmake/compiler.cmake)
 endif()
 
@@ -64,6 +68,21 @@ copa_setup_install(
   FEATURES cxx_std_20
   DOC ${PROJECT_SOURCE_DIR}/LICENSE.md
   INCLUDE ${PROJECT_SOURCE_DIR}/include/jitsuen)
+target_link_libraries(jitsuen_lib INTERFACE ${CMAKE_DL_LIBS})
+
+##======================================================================================================================
+## Kernels setup
+##======================================================================================================================
+if(JITSUEN_BUILD_KERNELS)
+  add_subdirectory(kernels)
+endif()
+
+##======================================================================================================================
+## Application setup
+##======================================================================================================================
+if(JITSUEN_BUILD_APPLICATION)
+  add_subdirectory(app)
+endif()
 
 ##======================================================================================================================
 ## Setup doxygen

@@ -7,5 +7,6 @@
 ## an image tag, a script to source, a wrapper to run cmake through, args for the configure, and test: false when its
 ## executables are built for another machine.
 runs-on: macos-15
+build-targets: "jitsuen-test jitsuen-kernels"
 rows:
-  - { name: "clang", preset: "clang-macos" }
+  - { name: "clang", preset: "clang-macos", args: "-DJITSUEN_BUILD_KERNELS=ON" }
