@@ -36,13 +36,18 @@ jobs:
 
       ## The pins of cmake/dependencies.cmake, so that this job and CPM read the same versions. A package declared
       ## there is cloned at its pin and installed into deps/prefix, where find_package looks for it.
-      - name: Fetch copacabana at its pin
+      - name: Fetch copacabana and TTS at their pins, and install TTS
         shell: bash
         run: |
           copa=$(sed -n 's/.*NAME COPACABANA.*GIT_TAG \([^ )]*\).*/\1/p' cmake/dependencies.cmake)
-          test -n "$copa"
+          tts=$(sed -n '/NAME TTS/,/)/s/.*GIT_TAG \([^ )]*\).*/\1/p' cmake/dependencies.cmake)
+          test -n "$copa" && test -n "$tts"
           git clone --quiet https://github.com/jfalcou/copacabana deps/copacabana
           git -C deps/copacabana checkout --quiet "$copa"
+          git clone --quiet https://github.com/jfalcou/tts deps/tts
+          git -C deps/tts checkout --quiet "$tts"
+          cmake -S deps/tts -B deps/tts/build -G Ninja -DTTS_BUILD_TEST=OFF -DTTS_BUILD_DOCUMENTATION=OFF -DTTS_QUIET=ON
+          cmake --install deps/tts/build --prefix "$PWD/deps/prefix"
 
       ## No _deps directory afterwards: CPM ran nothing.
       - name: Configure with the dependencies from the environment
