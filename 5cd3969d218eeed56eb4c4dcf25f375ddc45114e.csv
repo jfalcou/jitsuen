@@ -1,0 +1,4 @@
+"clang","test/CMakeFiles/unit.kernel.exe.dir/Debug/unit/kernel.cpp.o",162169,136302,120880
+"ld","unit/Debug/unit.kernel.exe",35752,22473,76816
+"clang","test/CMakeFiles/unit.version.exe.dir/Debug/unit/version.cpp.o",243087,215192,133612
+"ld","unit/Debug/unit.version.exe",29979,22984,76616
