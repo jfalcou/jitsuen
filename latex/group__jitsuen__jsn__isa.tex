@@ -1,0 +1,97 @@
+\doxysubsection{JSN\+\_\+\+ISA }
+\hypertarget{group__jitsuen__jsn__isa}{}\label{group__jitsuen__jsn__isa}\index{JSN\_ISA@{JSN\_ISA}}
+
+
+Name of the instruction set a kernel is built for.  
+
+
+\doxysubsubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}{JSN\+\_\+\+ISA}}~"{}generic"{}
+\end{DoxyCompactItemize}
+
+
+\doxysubsubsection{Detailed Description}
+Name of the instruction set a kernel is built for. 
+
+
+
+\label{doc-define-members}
+\Hypertarget{group__jitsuen__jsn__isa_doc-define-members}
+\doxysubsubsection{Macro Definition Documentation}
+\Hypertarget{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}\index{JSN\_ISA@{JSN\_ISA}!JSN\_ISA@{JSN\_ISA}}
+\index{JSN\_ISA@{JSN\_ISA}!JSN\_ISA@{JSN\_ISA}}
+\doxysubsubsubsection{\texorpdfstring{JSN\_ISA}{JSN\_ISA}}
+{\footnotesize\ttfamily \label{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb} 
+\+\#define JSN\+\_\+\+ISA~"{}generic"{}}
+
+
+
+{\ttfamily \+\#include $<$jitsuen/\+kernel.\+hpp$>$}
+
+{\ttfamily \doxylink{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}{JSN\+\_\+\+ISA}} is the string a kernel\textquotesingle{}s source assigns to \doxylink{structjsn_1_1kernel_aa6a735ade8c5a99b4355f96c5f5fb29e}{jsn::\+kernel::\+isa}. Its default is {\ttfamily "{}generic"{}}. Each build of a kernel defines {\ttfamily \doxylink{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}{JSN\+\_\+\+ISA}} as the name of its instruction set, so the libraries built from one source have distinct names.
+
+\doxysubsubsubsection*{Example }
+
+
+\begin{DoxyCodeInclude}{0}
+\DoxyCodeLine{\textcolor{comment}{//======================================================================================================================}}
+\DoxyCodeLine{\textcolor{comment}{/*}}
+\DoxyCodeLine{\textcolor{comment}{\ \ JITSUEN\ -\/\ Just\ In\ Time\ For\ The\ Show}}
+\DoxyCodeLine{\textcolor{comment}{\ \ Copyright\ :\ JITSUEN\ Project\ Contributors}}
+\DoxyCodeLine{\textcolor{comment}{\ \ SPDX-\/License-\/Identifier:\ BSL-\/1.0}}
+\DoxyCodeLine{\textcolor{comment}{*/}}
+\DoxyCodeLine{\textcolor{comment}{//======================================================================================================================}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#define\ TTS\_MAIN}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <jitsuen/kernel.hpp>}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <tts/tts.hpp>}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <algorithm>}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <array>}}
+\DoxyCodeLine{\textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\textcolor{keyword}{namespace}}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ \textcolor{keywordtype}{void}\ apply\_gain(\doxymbox{\hyperlink{structjsn_1_1frame}{jsn::frame}}\ \textcolor{keyword}{const}*\ in,\ \doxymbox{\hyperlink{structjsn_1_1frame}{jsn::frame}}*\ out,\ \doxymbox{\hyperlink{structjsn_1_1param}{jsn::param}}\ \textcolor{keyword}{const}*\ params)}
+\DoxyCodeLine{\ \ \{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keyword}{auto}\ \textcolor{keyword}{const}\ gain\ =\ params[\ 0\ ].\doxymbox{\hyperlink{structjsn_1_1param_acd2c3cb45e867b29b72f7e5e7fe6d7bb}{value}};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ y\ =\ 0;\ y\ <\ in-\/>\doxymbox{\hyperlink{structjsn_1_1frame_ad990ef8ee5972f9875391f61be47abbd}{height}};\ ++y)}
+\DoxyCodeLine{\ \ \ \ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \textcolor{keyword}{auto}\ \textcolor{keyword}{const}*\ src\ =\ in-\/>\doxymbox{\hyperlink{structjsn_1_1frame_a8caddcd40b617abb2f313d28b238b51a}{pixels}}\ +\ y\ *\ in-\/>\doxymbox{\hyperlink{structjsn_1_1frame_af16c3eb018905559d42ce331b596e5f5}{stride}};}
+\DoxyCodeLine{\ \ \ \ \ \ \textcolor{keyword}{auto}*\ \ \ \ \ \ \ dst\ =\ out-\/>\doxymbox{\hyperlink{structjsn_1_1frame_a8caddcd40b617abb2f313d28b238b51a}{pixels}}\ +\ y\ *\ out-\/>\doxymbox{\hyperlink{structjsn_1_1frame_af16c3eb018905559d42ce331b596e5f5}{stride}};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ 4\ *\ in-\/>\doxymbox{\hyperlink{structjsn_1_1frame_a003c41a376884c9a64fc0785b5bc623a}{width}};\ ++i)}
+\DoxyCodeLine{\ \ \ \ \ \ \ \ dst[\ i\ ]\ =\ \textcolor{keyword}{static\_cast<}std::uint8\_t\textcolor{keyword}{>}(std::min(gain\ *\ src[\ i\ ],\ 255.));}
+\DoxyCodeLine{\ \ \ \ \}}
+\DoxyCodeLine{\ \ \}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structjsn_1_1param}{jsn::param}}\ gain\_params[]\ =\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \{\textcolor{stringliteral}{"{}gain"{}},\ 0.,\ 4.,\ 1.\}}
+\DoxyCodeLine{\ \ \};}
+\DoxyCodeLine{\ \ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structjsn_1_1kernel}{jsn::kernel}}\ gain\_kernel\ =}
+\DoxyCodeLine{\ \ \ \ \ \ \{\doxymbox{\hyperlink{group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_ga47c056d632282ca06ab8296c91aaa63a}{jsn::interface\_version}},\ \textcolor{stringliteral}{"{}gain"{}},\ \doxymbox{\hyperlink{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}{JSN\_ISA}},\ 1,\ gain\_params,\ 1,\ apply\_gain\};}
+\DoxyCodeLine{\}}
+\DoxyCodeLine{}
+\DoxyCodeLine{\doxymbox{\hyperlink{group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_ga2260fe8d0da821d42195b9229b46fd63}{JSN\_KERNEL}}(gain\_kernel)}
+\DoxyCodeLine{}
+\DoxyCodeLine{TTS\_CASE(\textcolor{stringliteral}{"{}A\ kernel\ is\ called\ through\ its\ description"{}})}
+\DoxyCodeLine{\{}
+\DoxyCodeLine{\ \ std::array<std::uint8\_t,\ 8>\ source\ =\ \{10,\ 20,\ 30,\ 40,\ 100,\ 150,\ 200,\ 250\};}
+\DoxyCodeLine{\ \ std::array<std::uint8\_t,\ 8>\ result\ =\ \{\};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \doxymbox{\hyperlink{structjsn_1_1frame}{jsn::frame}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ in\ \{source.data(),\ 2,\ 1,\ 8\};}
+\DoxyCodeLine{\ \ \doxymbox{\hyperlink{structjsn_1_1frame}{jsn::frame}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ out\ \{result.data(),\ 2,\ 1,\ 8\};}
+\DoxyCodeLine{\ \ \doxymbox{\hyperlink{structjsn_1_1param}{jsn::param}}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ params[]\ =\ \{}
+\DoxyCodeLine{\ \ \ \ \ \ \{\textcolor{stringliteral}{"{}gain"{}},\ 0.,\ 4.,\ 2.\}}
+\DoxyCodeLine{\ \ \};}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ \textcolor{keyword}{auto}\ \textcolor{keyword}{const}*\ description\ =\ jsn\_describe();}
+\DoxyCodeLine{\ \ description-\/>process(\&in,\ \&out,\ params);}
+\DoxyCodeLine{}
+\DoxyCodeLine{\ \ TTS\_EXPECT((result\ ==\ std::array<std::uint8\_t,\ 8>\ \{20,\ 40,\ 60,\ 80,\ 200,\ 255,\ 255,\ 255\}));}
+\DoxyCodeLine{\};}
+
+\end{DoxyCodeInclude}
+ 

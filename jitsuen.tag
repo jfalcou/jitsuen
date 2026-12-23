@@ -43,6 +43,13 @@
       <arglist></arglist>
     </member>
     <member kind="variable">
+      <type>int</type>
+      <name>inputs</name>
+      <anchorfile>structjsn_1_1kernel.html</anchorfile>
+      <anchor>aba232800fdc374347a75dcf6de4a5cd2</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="variable">
       <type>char const  *</type>
       <name>isa</name>
       <anchorfile>structjsn_1_1kernel.html</anchorfile>
@@ -76,6 +83,66 @@
       <anchorfile>structjsn_1_1kernel.html</anchorfile>
       <anchor>a3001eeb6df1176cc889e2d2191fe4e2b</anchor>
       <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="class">
+    <name>jsn::library</name>
+    <filename>classjsn_1_1library.html</filename>
+    <member kind="function">
+      <type>kernel const *</type>
+      <name>description</name>
+      <anchorfile>classjsn_1_1library_af76997603972407a6ad478673e0762b7.html</anchorfile>
+      <anchor>af76997603972407a6ad478673e0762b7</anchor>
+      <arglist>() const noexcept</arglist>
+    </member>
+    <member kind="function">
+      <type></type>
+      <name>library</name>
+      <anchorfile>classjsn_1_1library.html</anchorfile>
+      <anchor>a9eed5d941efb9d9fda208b069c2aa637</anchor>
+      <arglist>() noexcept=default</arglist>
+    </member>
+    <member kind="function">
+      <type></type>
+      <name>library</name>
+      <anchorfile>classjsn_1_1library.html</anchorfile>
+      <anchor>a366455543ecda4b53049bf2de6e74b6e</anchor>
+      <arglist>(library &amp;&amp;other) noexcept</arglist>
+    </member>
+    <member kind="function">
+      <type></type>
+      <name>library</name>
+      <anchorfile>classjsn_1_1library_ad698b559788a94997c97e83ad7abe59f.html</anchorfile>
+      <anchor>ad698b559788a94997c97e83ad7abe59f</anchor>
+      <arglist>(std::filesystem::path const &amp;file)</arglist>
+    </member>
+    <member kind="function">
+      <type></type>
+      <name>operator bool</name>
+      <anchorfile>classjsn_1_1library.html</anchorfile>
+      <anchor>a1268cf3f0aa742669b6392b2aee71151</anchor>
+      <arglist>() const noexcept</arglist>
+    </member>
+    <member kind="function">
+      <type>library &amp;</type>
+      <name>operator=</name>
+      <anchorfile>classjsn_1_1library.html</anchorfile>
+      <anchor>abb90dbc7d32791a300a827c7d4d38fc8</anchor>
+      <arglist>(library &amp;&amp;other) noexcept</arglist>
+    </member>
+    <member kind="function">
+      <type>load_status</type>
+      <name>status</name>
+      <anchorfile>classjsn_1_1library.html</anchorfile>
+      <anchor>adb297fe861d4a489698d3972758fddf1</anchor>
+      <arglist>() const noexcept</arglist>
+    </member>
+    <member kind="function">
+      <type></type>
+      <name>~library</name>
+      <anchorfile>classjsn_1_1library.html</anchorfile>
+      <anchor>a94ce0b99087dac1411964d0a383cb066</anchor>
+      <arglist>()</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -115,7 +182,19 @@
     <filename>namespacejsn.html</filename>
     <class kind="struct">jsn::frame</class>
     <class kind="struct">jsn::kernel</class>
+    <class kind="class">jsn::library</class>
     <class kind="struct">jsn::param</class>
+    <member kind="enumeration">
+      <type></type>
+      <name>load_status</name>
+      <anchorfile>group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html</anchorfile>
+      <anchor>gabaf4ca45a7a3962c921f13cef3ebb4a9</anchor>
+      <arglist></arglist>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770">loaded</enumvalue>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb">no_library</enumvalue>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883">no_description</enumvalue>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9adb458540518d82d3cb8ace4f1bc4eb33">wrong_version</enumvalue>
+    </member>
     <member kind="variable">
       <type>constexpr int</type>
       <name>interface_version</name>
@@ -128,6 +207,18 @@
       <name>version</name>
       <anchorfile>namespacejsn.html</anchorfile>
       <anchor>ae60b8083e78de1225267e442bbae047d</anchor>
+      <arglist></arglist>
+    </member>
+  </compound>
+  <compound kind="group">
+    <name>jitsuen_jsn_isa</name>
+    <title>JSN_ISA</title>
+    <filename>group__jitsuen__jsn__isa.html</filename>
+    <member kind="define">
+      <type>#define</type>
+      <name>JSN_ISA</name>
+      <anchorfile>group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb.html</anchorfile>
+      <anchor>gab550887a2d77d6bd3b9db2d96708dcfb</anchor>
       <arglist></arglist>
     </member>
   </compound>
@@ -147,11 +238,29 @@
     <name>jitsuen_kernels</name>
     <title>Kernel Interface</title>
     <filename>group__jitsuen__kernels.html</filename>
+    <subgroup>jitsuen_jsn_isa</subgroup>
     <subgroup>jitsuen_jsn_kernel</subgroup>
     <subgroup>jitsuen_interface_version</subgroup>
     <class kind="struct">jsn::frame</class>
     <class kind="struct">jsn::kernel</class>
     <class kind="struct">jsn::param</class>
+  </compound>
+  <compound kind="group">
+    <name>jitsuen_loader</name>
+    <title>Kernel Loading</title>
+    <filename>group__jitsuen__loader.html</filename>
+    <class kind="class">jsn::library</class>
+    <member kind="enumeration">
+      <type></type>
+      <name>jsn::load_status</name>
+      <anchorfile>group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html</anchorfile>
+      <anchor>gabaf4ca45a7a3962c921f13cef3ebb4a9</anchor>
+      <arglist></arglist>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770">loaded</enumvalue>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb">no_library</enumvalue>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883">no_description</enumvalue>
+      <enumvalue file="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html" anchor="ggabaf4ca45a7a3962c921f13cef3ebb4a9adb458540518d82d3cb8ace4f1bc4eb33">wrong_version</enumvalue>
+    </member>
   </compound>
   <compound kind="group">
     <name>jitsuen_interface_version</name>

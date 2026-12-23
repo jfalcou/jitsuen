@@ -7,6 +7,7 @@
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>jitsuen: JSN_KERNEL</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -56,6 +57,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">jitsuen<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -140,8 +142,9 @@ $(function(){initNavTree('group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b922
 <div class="line">{                                                                                                \</div>
 <div class="line">  <span class="keywordflow">return</span> &amp;(k);                                                                                   \</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespacejsn_html"><div class="ttname"><a href="namespacejsn.html">jsn</a></div><div class="ttdoc">Root namespace for JITSUEN.</div><div class="ttdef"><b>Definition</b> jitsuen.hpp:15</div></div>
+<div class="ttc" id="anamespacejsn_html"><div class="ttname"><a href="namespacejsn.html">jsn</a></div><div class="ttdoc">Root namespace for JITSUEN.</div><div class="ttdef"><b>Definition</b> jitsuen.hpp:16</div></div>
 </div><!-- fragment --><p><span class="tt"><a class="el" href="#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL(k)</a></span> defines the function <span class="tt">jsn_describe</span>, with C linkage, which returns the address of <span class="tt">k</span>. The application reads the description of a loaded kernel through that function, so a kernel uses the macro once, at global scope.</p>
+<p>Every object with static storage duration in a kernel, <span class="tt">k</span> included, must be constant-initialized. The application loads every kernel in its folder, and calls only the ones whose instruction set the processor supports. Dynamic initialization runs at load time, so it would execute the instructions of a kernel the processor cannot run.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">k</td><td>Object of type <a class="el" href="structjsn_1_1kernel.html" title="Description of a kernel.">jsn::kernel</a> with static storage duration</td></tr>
@@ -184,7 +187,7 @@ $(function(){initNavTree('group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b922
 <div class="line">      {<span class="stringliteral">&quot;gain&quot;</span>, 0., 4., 1.}</div>
 <div class="line">  };</div>
 <div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1kernel.html">jsn::kernel</a> gain_kernel =</div>
-<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">jsn::interface_version</a>, <span class="stringliteral">&quot;gain&quot;</span>, <span class="stringliteral">&quot;generic&quot;</span>, gain_params, 1, apply_gain};</div>
+<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">jsn::interface_version</a>, <span class="stringliteral">&quot;gain&quot;</span>, <a class="code hl_define" href="group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a>, 1, gain_params, 1, apply_gain};</div>
 <div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><a class="code hl_define" href="#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a>(gain_kernel)</div>
@@ -206,7 +209,8 @@ $(function(){initNavTree('group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b922
 <div class="line">  TTS_EXPECT((result == std::array&lt;std::uint8_t, 8&gt; {20, 40, 60, 80, 200, 255, 255, 255}));</div>
 <div class="line">};</div>
 <div class="ttc" id="agroup__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_html_ga47c056d632282ca06ab8296c91aaa63a"><div class="ttname"><a href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">jsn::interface_version</a></div><div class="ttdeci">constexpr int interface_version</div><div class="ttdef"><b>Definition</b> kernel.hpp:37</div></div>
-<div class="ttc" id="agroup__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_html_ga2260fe8d0da821d42195b9229b46fd63"><div class="ttname"><a href="#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a></div><div class="ttdeci">#define JSN_KERNEL(k)</div><div class="ttdef"><b>Definition</b> kernel.hpp:103</div></div>
+<div class="ttc" id="agroup__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_html_gab550887a2d77d6bd3b9db2d96708dcfb"><div class="ttname"><a href="group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a></div><div class="ttdeci">#define JSN_ISA</div><div class="ttdef"><b>Definition</b> kernel.hpp:101</div></div>
+<div class="ttc" id="agroup__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_html_ga2260fe8d0da821d42195b9229b46fd63"><div class="ttname"><a href="#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a></div><div class="ttdeci">#define JSN_KERNEL(k)</div><div class="ttdef"><b>Definition</b> kernel.hpp:129</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html"><div class="ttname"><a href="structjsn_1_1frame.html">jsn::frame</a></div><div class="ttdoc">Image read or written by a kernel.</div><div class="ttdef"><b>Definition</b> kernel.hpp:45</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html_a003c41a376884c9a64fc0785b5bc623a"><div class="ttname"><a href="structjsn_1_1frame.html#a003c41a376884c9a64fc0785b5bc623a">jsn::frame::width</a></div><div class="ttdeci">int width</div><div class="ttdoc">Number of pixels in a row.</div><div class="ttdef"><b>Definition</b> kernel.hpp:47</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html_a8caddcd40b617abb2f313d28b238b51a"><div class="ttname"><a href="structjsn_1_1frame.html#a8caddcd40b617abb2f313d28b238b51a">jsn::frame::pixels</a></div><div class="ttdeci">std::uint8_t * pixels</div><div class="ttdoc">First byte of the first row.</div><div class="ttdef"><b>Definition</b> kernel.hpp:46</div></div>

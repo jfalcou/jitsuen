@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['param_0',['param',['../structjsn_1_1param.html',1,'jsn']]],
-  ['params_1',['params',['../structjsn_1_1kernel.html#a2fd6dc8afb75f4c5402aa14db00b20da',1,'jsn::kernel']]],
-  ['pixels_2',['pixels',['../structjsn_1_1frame.html#a8caddcd40b617abb2f313d28b238b51a',1,'jsn::frame']]],
-  ['process_3',['process',['../structjsn_1_1kernel_aba48738e69699c10c551b389efc7320c.html#aba48738e69699c10c551b389efc7320c',1,'jsn::kernel']]]
+  ['max_0',['max',['../structjsn_1_1param.html#a62d21fb3f4a4b82afa826bd7c7f14eb6',1,'jsn::param']]],
+  ['min_1',['min',['../structjsn_1_1param.html#afcdf236c498ab26612fc4160d84c88e1',1,'jsn::param']]]
 ];

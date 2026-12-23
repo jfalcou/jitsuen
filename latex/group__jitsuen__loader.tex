@@ -1,0 +1,71 @@
+\doxysection{Kernel Loading }
+\hypertarget{group__jitsuen__loader}{}\label{group__jitsuen__loader}\index{Kernel Loading@{Kernel Loading}}
+
+
+Types loading a kernel and reporting the outcome.  
+
+
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{classjsn_1_1library}{jsn::\+library}}
+\begin{DoxyCompactList}\small\item\em Kernel loaded from a file. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Enumerations}
+\begin{DoxyCompactItemize}
+\item 
+enum class \doxymbox{\hyperlink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_gabaf4ca45a7a3962c921f13cef3ebb4a9}{jsn::\+load\+\_\+status}} \{ \doxymbox{\hyperlink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770}{jsn::\+load\+\_\+status::\+loaded}}
+, \doxymbox{\hyperlink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb}{jsn::\+load\+\_\+status::\+no\+\_\+library}}
+, \doxymbox{\hyperlink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883}{jsn::\+load\+\_\+status::\+no\+\_\+description}}
+, \doxymbox{\hyperlink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9adb458540518d82d3cb8ace4f1bc4eb33}{jsn::\+load\+\_\+status::\+wrong\+\_\+version}}
+ \}
+\begin{DoxyCompactList}\small\item\em Outcome of loading a kernel. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Types loading a kernel and reporting the outcome. 
+
+An application loads a kernel from its file with \doxylink{classjsn_1_1library}{jsn::\+library}, and reads the kernel\textquotesingle{}s description once \doxylink{classjsn_1_1library_adb297fe861d4a489698d3972758fddf1}{jsn::\+library::\+status} is \doxylink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770}{jsn::\+load\+\_\+status::\+loaded}. 
+
+\label{doc-enum-members}
+\Hypertarget{group__jitsuen__loader_doc-enum-members}
+\doxysubsection{Enumeration Type Documentation}
+\Hypertarget{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_gabaf4ca45a7a3962c921f13cef3ebb4a9}\index{Kernel Loading@{Kernel Loading}!load\_status@{load\_status}}
+\index{load\_status@{load\_status}!Kernel Loading@{Kernel Loading}}
+\doxysubsubsection{\texorpdfstring{load\_status}{load\_status}}
+{\footnotesize\ttfamily \label{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_gabaf4ca45a7a3962c921f13cef3ebb4a9} 
+enum class \doxymbox{\hyperlink{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_gabaf4ca45a7a3962c921f13cef3ebb4a9}{jsn::\+load\+\_\+status}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+{\ttfamily \+\#include $<$jitsuen/\+loader.\+hpp$>$}
+
+
+
+Outcome of loading a kernel. 
+
+\begin{DoxyEnumFields}[2]{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{loaded@{loaded}!Kernel Loading@{Kernel Loading}}
+\index{Kernel Loading@{Kernel Loading}!loaded@{loaded}}
+}\Hypertarget{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770}\label{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770} 
+loaded&The kernel is loaded and its description is readable. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{no\_library@{no\_library}!Kernel Loading@{Kernel Loading}}
+\index{Kernel Loading@{Kernel Loading}!no\_library@{no\_library}}
+}\Hypertarget{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb}\label{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb} 
+no\+\_\+library&The system loaded no library from the file. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{no\_description@{no\_description}!Kernel Loading@{Kernel Loading}}
+\index{Kernel Loading@{Kernel Loading}!no\_description@{no\_description}}
+}\Hypertarget{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883}\label{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883} 
+no\+\_\+description&The library has no function {\ttfamily jsn\+\_\+describe}, or that function returned null. \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{wrong\_version@{wrong\_version}!Kernel Loading@{Kernel Loading}}
+\index{Kernel Loading@{Kernel Loading}!wrong\_version@{wrong\_version}}
+}\Hypertarget{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9adb458540518d82d3cb8ace4f1bc4eb33}\label{group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9_ggabaf4ca45a7a3962c921f13cef3ebb4a9adb458540518d82d3cb8ace4f1bc4eb33} 
+wrong\+\_\+version&The kernel was built for another value of \doxylink{group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_ga47c056d632282ca06ab8296c91aaa63a}{jsn::\+interface\+\_\+version}. \\
+\hline
+
+\end{DoxyEnumFields}

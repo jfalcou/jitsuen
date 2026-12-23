@@ -7,6 +7,7 @@
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>jitsuen: jsn::kernel Struct Reference</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -56,6 +57,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">jitsuen<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -137,6 +139,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a0de17405425ddb06963389cebbee9a70" id="r_a0de17405425ddb06963389cebbee9a70"><td class="memItemLeft"><a id="a0de17405425ddb06963389cebbee9a70" name="a0de17405425ddb06963389cebbee9a70"></a>
 int&#160;</td><td class="memItemRight"><b>count</b></td></tr>
 <tr class="memdesc:a0de17405425ddb06963389cebbee9a70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of parameters. <br /></td></tr>
+<tr class="memitem:aba232800fdc374347a75dcf6de4a5cd2" id="r_aba232800fdc374347a75dcf6de4a5cd2"><td class="memItemLeft"><a id="aba232800fdc374347a75dcf6de4a5cd2" name="aba232800fdc374347a75dcf6de4a5cd2"></a>
+int&#160;</td><td class="memItemRight"><b>inputs</b></td></tr>
+<tr class="memdesc:aba232800fdc374347a75dcf6de4a5cd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of frames the kernel reads, 0 or 1. <br /></td></tr>
 <tr class="memitem:aa6a735ade8c5a99b4355f96c5f5fb29e" id="r_aa6a735ade8c5a99b4355f96c5f5fb29e"><td class="memItemLeft"><a id="aa6a735ade8c5a99b4355f96c5f5fb29e" name="aa6a735ade8c5a99b4355f96c5f5fb29e"></a>
 char const  *&#160;</td><td class="memItemRight"><b>isa</b></td></tr>
 <tr class="memdesc:aa6a735ade8c5a99b4355f96c5f5fb29e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of the instruction set the kernel is built for. <br /></td></tr>
@@ -190,7 +195,7 @@ int&#160;</td><td class="memItemRight"><b>version</b></td></tr>
 <div class="line">      {<span class="stringliteral">&quot;gain&quot;</span>, 0., 4., 1.}</div>
 <div class="line">  };</div>
 <div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1kernel.html">jsn::kernel</a> gain_kernel =</div>
-<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">jsn::interface_version</a>, <span class="stringliteral">&quot;gain&quot;</span>, <span class="stringliteral">&quot;generic&quot;</span>, gain_params, 1, apply_gain};</div>
+<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">jsn::interface_version</a>, <span class="stringliteral">&quot;gain&quot;</span>, <a class="code hl_define" href="group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a>, 1, gain_params, 1, apply_gain};</div>
 <div class="line">}</div>
 <div class="line"> </div>
 <div class="line"><a class="code hl_define" href="group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a>(gain_kernel)</div>
@@ -212,14 +217,15 @@ int&#160;</td><td class="memItemRight"><b>version</b></td></tr>
 <div class="line">  TTS_EXPECT((result == std::array&lt;std::uint8_t, 8&gt; {20, 40, 60, 80, 200, 255, 255, 255}));</div>
 <div class="line">};</div>
 <div class="ttc" id="agroup__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_html_ga47c056d632282ca06ab8296c91aaa63a"><div class="ttname"><a href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">jsn::interface_version</a></div><div class="ttdeci">constexpr int interface_version</div><div class="ttdef"><b>Definition</b> kernel.hpp:37</div></div>
-<div class="ttc" id="agroup__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_html_ga2260fe8d0da821d42195b9229b46fd63"><div class="ttname"><a href="group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a></div><div class="ttdeci">#define JSN_KERNEL(k)</div><div class="ttdef"><b>Definition</b> kernel.hpp:103</div></div>
+<div class="ttc" id="agroup__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_html_gab550887a2d77d6bd3b9db2d96708dcfb"><div class="ttname"><a href="group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a></div><div class="ttdeci">#define JSN_ISA</div><div class="ttdef"><b>Definition</b> kernel.hpp:101</div></div>
+<div class="ttc" id="agroup__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_html_ga2260fe8d0da821d42195b9229b46fd63"><div class="ttname"><a href="group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a></div><div class="ttdeci">#define JSN_KERNEL(k)</div><div class="ttdef"><b>Definition</b> kernel.hpp:129</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html"><div class="ttname"><a href="structjsn_1_1frame.html">jsn::frame</a></div><div class="ttdoc">Image read or written by a kernel.</div><div class="ttdef"><b>Definition</b> kernel.hpp:45</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html_a003c41a376884c9a64fc0785b5bc623a"><div class="ttname"><a href="structjsn_1_1frame.html#a003c41a376884c9a64fc0785b5bc623a">jsn::frame::width</a></div><div class="ttdeci">int width</div><div class="ttdoc">Number of pixels in a row.</div><div class="ttdef"><b>Definition</b> kernel.hpp:47</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html_a8caddcd40b617abb2f313d28b238b51a"><div class="ttname"><a href="structjsn_1_1frame.html#a8caddcd40b617abb2f313d28b238b51a">jsn::frame::pixels</a></div><div class="ttdeci">std::uint8_t * pixels</div><div class="ttdoc">First byte of the first row.</div><div class="ttdef"><b>Definition</b> kernel.hpp:46</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html_ad990ef8ee5972f9875391f61be47abbd"><div class="ttname"><a href="structjsn_1_1frame.html#ad990ef8ee5972f9875391f61be47abbd">jsn::frame::height</a></div><div class="ttdeci">int height</div><div class="ttdoc">Number of rows.</div><div class="ttdef"><b>Definition</b> kernel.hpp:48</div></div>
 <div class="ttc" id="astructjsn_1_1frame_html_af16c3eb018905559d42ce331b596e5f5"><div class="ttname"><a href="structjsn_1_1frame.html#af16c3eb018905559d42ce331b596e5f5">jsn::frame::stride</a></div><div class="ttdeci">int stride</div><div class="ttdoc">Number of bytes between the starts of two consecutive rows.</div><div class="ttdef"><b>Definition</b> kernel.hpp:49</div></div>
 <div class="ttc" id="astructjsn_1_1kernel_html"><div class="ttname"><a href="structjsn_1_1kernel.html">jsn::kernel</a></div><div class="ttdoc">Description of a kernel.</div><div class="ttdef"><b>Definition</b> kernel.hpp:68</div></div>
-<div class="ttc" id="astructjsn_1_1kernel_html_a2fd6dc8afb75f4c5402aa14db00b20da"><div class="ttname"><a href="#a2fd6dc8afb75f4c5402aa14db00b20da">jsn::kernel::params</a></div><div class="ttdeci">param const  * params</div><div class="ttdoc">First of the count parameters.</div><div class="ttdef"><b>Definition</b> kernel.hpp:72</div></div>
+<div class="ttc" id="astructjsn_1_1kernel_html_a2fd6dc8afb75f4c5402aa14db00b20da"><div class="ttname"><a href="#a2fd6dc8afb75f4c5402aa14db00b20da">jsn::kernel::params</a></div><div class="ttdeci">param const  * params</div><div class="ttdoc">First of the count parameters.</div><div class="ttdef"><b>Definition</b> kernel.hpp:73</div></div>
 <div class="ttc" id="astructjsn_1_1param_html"><div class="ttname"><a href="structjsn_1_1param.html">jsn::param</a></div><div class="ttdoc">Named value passed to a kernel at each call.</div><div class="ttdef"><b>Definition</b> kernel.hpp:55</div></div>
 </div><!-- fragment --> </div></div><!-- contents -->
 </div><!-- doc-content -->

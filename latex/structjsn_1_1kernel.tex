@@ -15,6 +15,9 @@ Description of a kernel.
 \Hypertarget{structjsn_1_1kernel_a0de17405425ddb06963389cebbee9a70}\label{structjsn_1_1kernel_a0de17405425ddb06963389cebbee9a70} 
 int {\bfseries count}
 \begin{DoxyCompactList}\small\item\em Number of parameters. \end{DoxyCompactList}\item 
+\Hypertarget{structjsn_1_1kernel_aba232800fdc374347a75dcf6de4a5cd2}\label{structjsn_1_1kernel_aba232800fdc374347a75dcf6de4a5cd2} 
+int {\bfseries inputs}
+\begin{DoxyCompactList}\small\item\em Number of frames the kernel reads, 0 or 1. \end{DoxyCompactList}\item 
 \Hypertarget{structjsn_1_1kernel_aa6a735ade8c5a99b4355f96c5f5fb29e}\label{structjsn_1_1kernel_aa6a735ade8c5a99b4355f96c5f5fb29e} 
 char const  \texorpdfstring{$\ast$}{*} {\bfseries isa}
 \begin{DoxyCompactList}\small\item\em Name of the instruction set the kernel is built for. \end{DoxyCompactList}\item 
@@ -73,7 +76,7 @@ Description of a kernel.
 \DoxyCodeLine{\ \ \ \ \ \ \{\textcolor{stringliteral}{"{}gain"{}},\ 0.,\ 4.,\ 1.\}}
 \DoxyCodeLine{\ \ \};}
 \DoxyCodeLine{\ \ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structjsn_1_1kernel}{jsn::kernel}}\ gain\_kernel\ =}
-\DoxyCodeLine{\ \ \ \ \ \ \{\doxymbox{\hyperlink{group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_ga47c056d632282ca06ab8296c91aaa63a}{jsn::interface\_version}},\ \textcolor{stringliteral}{"{}gain"{}},\ \textcolor{stringliteral}{"{}generic"{}},\ gain\_params,\ 1,\ apply\_gain\};}
+\DoxyCodeLine{\ \ \ \ \ \ \{\doxymbox{\hyperlink{group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_ga47c056d632282ca06ab8296c91aaa63a}{jsn::interface\_version}},\ \textcolor{stringliteral}{"{}gain"{}},\ \doxymbox{\hyperlink{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}{JSN\_ISA}},\ 1,\ gain\_params,\ 1,\ apply\_gain\};}
 \DoxyCodeLine{\}}
 \DoxyCodeLine{}
 \DoxyCodeLine{\doxymbox{\hyperlink{group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_ga2260fe8d0da821d42195b9229b46fd63}{JSN\_KERNEL}}(gain\_kernel)}
@@ -111,4 +114,6 @@ void(\texorpdfstring{$\ast$}{*} jsn::\+kernel::\+process) (\doxymbox{\hyperlink{
 
 Computes {\ttfamily out} from {\ttfamily in}. 
 
-{\ttfamily in} and {\ttfamily out} have the same width and the same height. {\ttfamily \doxylink{structjsn_1_1kernel_a2fd6dc8afb75f4c5402aa14db00b20da}{params}} points to {\ttfamily \doxylink{structjsn_1_1kernel_a0de17405425ddb06963389cebbee9a70}{count}} parameters, in the order of \doxylink{structjsn_1_1kernel_a2fd6dc8afb75f4c5402aa14db00b20da}{jsn::\+kernel::\+params}. 
+{\ttfamily in} is null when \doxylink{structjsn_1_1kernel_aba232800fdc374347a75dcf6de4a5cd2}{jsn::\+kernel::\+inputs} is 0, and has the width and the height of {\ttfamily out} otherwise.
+
+{\ttfamily \doxylink{structjsn_1_1kernel_a2fd6dc8afb75f4c5402aa14db00b20da}{params}} points to {\ttfamily \doxylink{structjsn_1_1kernel_a0de17405425ddb06963389cebbee9a70}{count}} parameters, in the order of \doxylink{structjsn_1_1kernel_a2fd6dc8afb75f4c5402aa14db00b20da}{jsn::\+kernel::\+params}. 

@@ -27,7 +27,7 @@ dark-mode-toggle {
     white-space : nowrap;
     background: white;
     border-radius: 0.65em;
-    border: 1px solid #DBB6DF;
+    border: 1px solid #B1E5E2;
     z-index: 102;
     margin-right: 4px;
 }
@@ -225,7 +225,7 @@ a.SelectItem:active {
 
 a.SelectItem:hover {
     color: white;
-    background-color: #833C8D;
+    background-color: #329792;
     outline-style: none;
     text-decoration: none;
     cursor: pointer;
@@ -303,7 +303,7 @@ div.SRPage {
 
 .SRSymbol {
     font-weight: bold;
-    color: #8E4198;
+    color: #36A39E;
     font-family: Arial,Verdana,sans-serif;
     text-decoration: none;
     outline: none;
@@ -311,7 +311,7 @@ div.SRPage {
 
 a.SRScope {
     display: block;
-    color: #8E4198;
+    color: #36A39E;
     font-family: Arial,Verdana,sans-serif;
     font-size: 8pt;
     text-decoration: none;
@@ -351,9 +351,9 @@ div.searchresults {
 /*---------------- External search page results */
 
 .pages b {
-   color: #75357D;
+   color: #2C8682;
    padding: 5px 5px 3px 5px;
-   background-color: #EDDBEF;
+   background-color: #D9F2F1;
    border-radius: 4px;
 }
 

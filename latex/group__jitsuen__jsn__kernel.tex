@@ -40,6 +40,8 @@ Export of the description of a kernel.
 \end{DoxyCode}
 {\ttfamily \doxylink{group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_ga2260fe8d0da821d42195b9229b46fd63}{JSN\+\_\+\+KERNEL(k)}} defines the function {\ttfamily jsn\+\_\+describe}, with C linkage, which returns the address of {\ttfamily k}. The application reads the description of a loaded kernel through that function, so a kernel uses the macro once, at global scope.
 
+Every object with static storage duration in a kernel, {\ttfamily k} included, must be constant-\/initialized. The application loads every kernel in its folder, and calls only the ones whose instruction set the processor supports. Dynamic initialization runs at load time, so it would execute the instructions of a kernel the processor cannot run.
+
 
 \begin{DoxyParams}{Parameters}
 {\em k} & Object of type \doxylink{structjsn_1_1kernel}{jsn::\+kernel} with static storage duration\\
@@ -84,7 +86,7 @@ Export of the description of a kernel.
 \DoxyCodeLine{\ \ \ \ \ \ \{\textcolor{stringliteral}{"{}gain"{}},\ 0.,\ 4.,\ 1.\}}
 \DoxyCodeLine{\ \ \};}
 \DoxyCodeLine{\ \ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structjsn_1_1kernel}{jsn::kernel}}\ gain\_kernel\ =}
-\DoxyCodeLine{\ \ \ \ \ \ \{\doxymbox{\hyperlink{group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_ga47c056d632282ca06ab8296c91aaa63a}{jsn::interface\_version}},\ \textcolor{stringliteral}{"{}gain"{}},\ \textcolor{stringliteral}{"{}generic"{}},\ gain\_params,\ 1,\ apply\_gain\};}
+\DoxyCodeLine{\ \ \ \ \ \ \{\doxymbox{\hyperlink{group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a_ga47c056d632282ca06ab8296c91aaa63a}{jsn::interface\_version}},\ \textcolor{stringliteral}{"{}gain"{}},\ \doxymbox{\hyperlink{group__jitsuen__jsn__isa_gab550887a2d77d6bd3b9db2d96708dcfb_gab550887a2d77d6bd3b9db2d96708dcfb}{JSN\_ISA}},\ 1,\ gain\_params,\ 1,\ apply\_gain\};}
 \DoxyCodeLine{\}}
 \DoxyCodeLine{}
 \DoxyCodeLine{\doxymbox{\hyperlink{group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63_ga2260fe8d0da821d42195b9229b46fd63}{JSN\_KERNEL}}(gain\_kernel)}

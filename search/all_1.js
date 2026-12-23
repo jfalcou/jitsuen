@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['frame_0',['frame',['../structjsn_1_1frame.html',1,'jsn']]]
+  ['description_0',['description',['../classjsn_1_1library_af76997603972407a6ad478673e0762b7.html#af76997603972407a6ad478673e0762b7',1,'jsn::library']]]
 ];

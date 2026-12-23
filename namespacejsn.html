@@ -7,6 +7,7 @@
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>jitsuen: jsn Namespace Reference</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -56,6 +57,7 @@ MathJax.Hub.Config({
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
   <td id="projectalign">
    <div id="projectname">jitsuen<span id="projectnumber">&#160;v0.1.0</span>
    </div>
@@ -122,6 +124,7 @@ $(function(){initNavTree('namespacejsn.html','',''); });
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">jsn Namespace Reference</div></div>
 </div><!--header-->
@@ -136,12 +139,23 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Image read or written by a kernel.  <a href="structjsn_1_1frame.html#details">More...</a><br /></td></tr>
 <tr class="memitem:kernel" id="r_kernel"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjsn_1_1kernel.html">kernel</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of a kernel.  <a href="structjsn_1_1kernel.html#details">More...</a><br /></td></tr>
+<tr class="memitem:library" id="r_library"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classjsn_1_1library.html">library</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kernel loaded from a file.  <a href="classjsn_1_1library.html#details">More...</a><br /></td></tr>
 <tr class="memitem:param" id="r_param"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structjsn_1_1param.html">param</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Named value passed to a kernel at each call.  <a href="structjsn_1_1param.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:gabaf4ca45a7a3962c921f13cef3ebb4a9" id="r_gabaf4ca45a7a3962c921f13cef3ebb4a9"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#gabaf4ca45a7a3962c921f13cef3ebb4a9">load_status</a> { <a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770">load_status::loaded</a>
+, <a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb">load_status::no_library</a>
+, <a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883">load_status::no_description</a>
+, <a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9adb458540518d82d3cb8ace4f1bc4eb33">load_status::wrong_version</a>
+ }</td></tr>
+<tr class="memdesc:gabaf4ca45a7a3962c921f13cef3ebb4a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Outcome of loading a kernel.  <a href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#gabaf4ca45a7a3962c921f13cef3ebb4a9">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:ga47c056d632282ca06ab8296c91aaa63a" id="r_ga47c056d632282ca06ab8296c91aaa63a"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">interface_version</a> = 1</td></tr>
+<tr class="memitem:ga47c056d632282ca06ab8296c91aaa63a" id="r_ga47c056d632282ca06ab8296c91aaa63a"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a">interface_version</a> = 2</td></tr>
 <tr class="memitem:ae60b8083e78de1225267e442bbae047d" id="r_ae60b8083e78de1225267e442bbae047d"><td class="memItemLeft"><a id="ae60b8083e78de1225267e442bbae047d" name="ae60b8083e78de1225267e442bbae047d"></a>
 constexpr std::string_view&#160;</td><td class="memItemRight"><b>version</b> = &quot;0.1.0&quot;</td></tr>
 <tr class="memdesc:ae60b8083e78de1225267e442bbae047d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The version this header was built from, as major.minor.patch. <br /></td></tr>

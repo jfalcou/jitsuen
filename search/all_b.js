@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['value_0',['value',['../structjsn_1_1param.html#acd2c3cb45e867b29b72f7e5e7fe6d7bb',1,'jsn::param']]],
-  ['version_1',['version',['../structjsn_1_1kernel.html#a3001eeb6df1176cc889e2d2191fe4e2b',1,'jsn::kernel::version'],['../namespacejsn.html#ae60b8083e78de1225267e442bbae047d',1,'jsn::version']]]
+  ['operator_20bool_0',['operator bool',['../classjsn_1_1library.html#a1268cf3f0aa742669b6392b2aee71151',1,'jsn::library']]],
+  ['operator_3d_1',['operator=',['../classjsn_1_1library.html#abb90dbc7d32791a300a827c7d4d38fc8',1,'jsn::library']]]
 ];

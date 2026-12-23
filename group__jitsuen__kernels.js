@@ -1,5 +1,6 @@
 var group__jitsuen__kernels =
 [
+    [ "JSN_ISA", "group__jitsuen__jsn__isa.html", "group__jitsuen__jsn__isa" ],
     [ "JSN_KERNEL", "group__jitsuen__jsn__kernel.html", "group__jitsuen__jsn__kernel" ],
     [ "jsn::interface_version", "group__jitsuen__interface__version.html", "group__jitsuen__interface__version" ],
     [ "jsn::frame", "structjsn_1_1frame.html", [
@@ -10,6 +11,7 @@ var group__jitsuen__kernels =
     ] ],
     [ "jsn::kernel", "structjsn_1_1kernel.html", [
       [ "count", "structjsn_1_1kernel.html#a0de17405425ddb06963389cebbee9a70", null ],
+      [ "inputs", "structjsn_1_1kernel.html#aba232800fdc374347a75dcf6de4a5cd2", null ],
       [ "isa", "structjsn_1_1kernel.html#aa6a735ade8c5a99b4355f96c5f5fb29e", null ],
       [ "name", "structjsn_1_1kernel.html#a6d75e3d12f92bbec13b71e74610b775f", null ],
       [ "params", "structjsn_1_1kernel.html#a2fd6dc8afb75f4c5402aa14db00b20da", null ],

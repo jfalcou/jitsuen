@@ -1,7 +1,8 @@
 var searchData=
 [
-  ['jitsuen_0',['JITSUEN',['../index.html',1,'']]],
-  ['jsn_1',['jsn',['../namespacejsn.html',1,'']]],
-  ['jsn_3a_3ainterface_5fversion_2',['jsn::interface_version',['../group__jitsuen__interface__version.html',1,'']]],
-  ['jsn_5fkernel_3',['JSN_KERNEL',['../group__jitsuen__jsn__kernel_ga2260fe8d0da821d42195b9229b46fd63.html#ga2260fe8d0da821d42195b9229b46fd63',1,'JSN_KERNEL:&#160;kernel.hpp'],['../group__jitsuen__jsn__kernel.html',1,'JSN_KERNEL']]]
+  ['inputs_0',['inputs',['../structjsn_1_1kernel.html#aba232800fdc374347a75dcf6de4a5cd2',1,'jsn::kernel']]],
+  ['installing_1',['Installing',['../index.html#install',1,'']]],
+  ['interface_2',['Kernel Interface',['../group__jitsuen__kernels.html',1,'']]],
+  ['interface_5fversion_3',['interface_version',['../group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a',1,'jsn']]],
+  ['isa_4',['isa',['../structjsn_1_1kernel.html#aa6a735ade8c5a99b4355f96c5f5fb29e',1,'jsn::kernel']]]
 ];
