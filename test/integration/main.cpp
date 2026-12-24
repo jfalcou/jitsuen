@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  JITSUEN - Just In Time For The Show
-  Copyright : JITSUEN Project Contributors
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================

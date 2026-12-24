@@ -1,9 +1,7 @@
 ##======================================================================================================================
-##  JITSUEN - Just In Time For The Show
-##  Copyright : JITSUEN Project Contributors
+##  SPDX-FileCopyrightText: JITSUEN Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
-# CPM is vendored upstream code, excluded from the formatting hooks
 exclude: |
     (?x)^(
         cmake/CPM\.cmake|
@@ -31,3 +29,11 @@ repos:
   hooks:
   - id: cmake-format
   - id: cmake-lint
+- repo: https://codeberg.org/fsfe/reuse-tool
+  rev: v6.3.0
+  hooks:
+  - id: reuse
+- repo: https://github.com/jfalcou/copacabana
+  rev: 7cee1b4fbe0af95579dce8f39d92830383e9b51c
+  hooks:
+  - id: banner

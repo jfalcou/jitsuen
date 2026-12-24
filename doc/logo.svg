@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 270" width="300" height="270">
   <circle cx="150" cy="135" r="120" fill="#C6ECEA" stroke="#297A76" stroke-width="8"/>
   <circle cx="104" cy="89" r="38" fill="#6ECFCA" stroke="#297A76" stroke-width="6"/>

@@ -1,6 +1,5 @@
 ##======================================================================================================================
-##  JITSUEN - Just In Time For The Show
-##  Copyright : JITSUEN Project Contributors
+##  SPDX-FileCopyrightText: JITSUEN Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 
@@ -9,8 +8,6 @@
 ##======================================================================================================================
 add_library(jitsuen_flags INTERFACE)
 
-## Held in a variable so the calls below stay on one line: a wrapped argument list aligns its continuation on the
-## column the list opens at, which moves with the length of the target's name.
 set(JITSUEN_WARNINGS -Werror -Wall -Wextra -Wunused-variable -Wshadow)
 
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang")
