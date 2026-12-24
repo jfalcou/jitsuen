@@ -8,10 +8,4 @@
 
 #include <jitsuen/jitsuen.hpp>
 
-int main()
-{
-  std::cout << "jitsuen ";
-  std::cout << jsn::version << "\n";
-
-  return jsn::version.empty() ? 1 : 0;
-}
+int main() { std::cout << "jitsuen " << jsn::version.major << '.' << jsn::version.minor << "\n"; }

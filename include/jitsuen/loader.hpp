@@ -24,18 +24,16 @@
 #include <dlfcn.h>
 #endif
 
-//======================================================================================================================
-//! @defgroup jitsuen_loader Kernel Loading
-//! @brief Types loading a kernel and reporting the outcome
-//!
-//! An application loads a kernel from its file with jsn::library, and reads the kernel's
-//! description once jsn::library::status is jsn::load_status::loaded.
-//======================================================================================================================
-
 namespace jsn
 {
   //! @ingroup jitsuen_loader
   //! @brief Outcome of loading a kernel
+  //!
+  //! @groupheader{Header file}
+  //!
+  //! @code
+  //! #include <jitsuen/loader.hpp>
+  //! @endcode
   enum class load_status
   {
     loaded,         //!< The kernel is loaded and its description is readable
@@ -51,8 +49,14 @@ namespace jsn
   //! system unloads a shared library when the last `library` loaded from its file releases it. A
   //! `library` is movable and not copyable.
   //!
+  //! @groupheader{Header file}
+  //!
+  //! @code
+  //! #include <jitsuen/loader.hpp>
+  //! @endcode
+  //!
   //! @groupheader{Example}
-  //! @include doc/loader/library.cpp
+  //! @godbolt{doc/loader/library.cpp,snippet}
   class library
   {
   public:

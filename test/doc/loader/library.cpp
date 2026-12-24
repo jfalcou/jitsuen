@@ -4,6 +4,7 @@
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
+//! [snippet]
 #include <jitsuen/loader.hpp>
 
 #include <iostream>
@@ -16,3 +17,4 @@ int main(int argc, char** argv)
   if(gain) std::cout << gain.description()->name << " for " << gain.description()->isa << "\n";
   else std::cout << "no kernel loaded\n";
 }
+//! [snippet]
