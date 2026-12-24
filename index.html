@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,7 +10,24 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>jitsuen: JITSUEN</title>
+<!--
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<meta name="description" content="Just In Time For The Show" />
+<link rel="canonical" href="https://jfalcou.github.io/jitsuen/" />
+<meta property="og:title" content="JITSUEN - Just In Time For The Show" />
+<meta property="og:description" content="Just In Time For The Show" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/jitsuen/" />
+<meta property="og:image" content="https://jfalcou.github.io/jitsuen/card.png" />
+<meta property="og:site_name" content="JITSUEN Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="JITSUEN - Just In Time For The Show" />
+<meta name="twitter:description" content="Just In Time For The Show" />
+<meta name="twitter:image" content="https://jfalcou.github.io/jitsuen/card.png" />
+<title>jitsuen: Introduction</title>
 <link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
@@ -16,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -34,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -48,6 +73,10 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/jitsuen" class="github-corner" title="View source on GitHub" target="_blank">
     <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
     <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
@@ -61,7 +90,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">jitsuen<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Just In Time For The Show</div>
   </td>
  </tr>
  </tbody>
@@ -122,21 +150,121 @@ $(function(){initNavTree('index.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">JITSUEN </div></div>
+  <div class="headertitle"><div class="title">Introduction </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p>Just In Time For The Show</p>
-<h1 class="doxsection"><a class="anchor" id="start"></a>
-Getting started</h1>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;jitsuen/jitsuen.hpp&gt;</span></div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="install"></a>
-Installing</h1>
-<div data-language="cmake"></div><div class="fragment"><div class="line">CPMAddPackage(NAME JITSUEN GIT_REPOSITORY https://github.com/jfalcou/jitsuen GIT_TAG main)</div>
+<div class="textblock"><p><b>JITSUEN</b> is a C++20 application for the live demonstration of image kernels, built with the <a href="https://jfalcou.github.io/copacabana/">COPACABANA</a> CMake functions. It applies a kernel to a frame, displays the result, and times each call, so that two versions of an algorithm run one after the other on the same image in front of an audience. The frame comes from a camera, an image file, or a generator.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+Features</h1>
+<ul>
+<li><b>Kernels as plugins</b>: a kernel is a shared library built against the <a class="el" href="group__jitsuen__kernels.html" title="Kernel Interface">kernel interface</a> of <span class="tt">&lt;jitsuen/kernel.hpp&gt;</span>. The application loads every kernel in the folder <span class="tt">kernels</span> beside its executable.</li>
+<li><b>One kernel per instruction set</b>: the build compiles each kernel once per instruction set that <span class="tt">JITSUEN_KERNEL_ISA</span> lists. On x86-64, the default list is SSE2, AVX2, and AVX-512, and the application runs these variants on the processors that support them.</li>
+<li><b>Live sources</b>: a camera, an image file, or a generated frame, each flipped horizontally or vertically on demand. A camera runs in any of its formats, and an image is a PNG or BMP file.</li>
+<li><b>Timing</b>: the time of each call, in milliseconds and in cycles per pixel, with a rolling graph of both.</li>
+<li><b>Parameters</b>: the application shows a slider per kernel parameter. A slider keeps its value when the next kernel or instruction set has a parameter of the same name.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+Example</h1>
+<p>A <a class="el" href="tutorial.html" title="Tutorial">kernel</a> computes an output frame from an input frame and its parameters, and the macro <a class="el" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a> exports its description. This kernel multiplies every channel by a gain. Saved in the repository folder <span class="tt">kernels/</span>, it appears in the application's kernel menu as <span class="tt">gain</span>, with one entry per instruction set and a slider for the gain:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;jitsuen/kernel.hpp&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">namespace</span></div>
+<div class="line">{</div>
+<div class="line">  <span class="keywordtype">void</span> apply_gain(<a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a> <span class="keyword">const</span>* in, <a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a>* out, <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a> <span class="keyword">const</span>* params)</div>
+<div class="line">  {</div>
+<div class="line">    <span class="keyword">auto</span> <span class="keyword">const</span> gain = params[ 0 ].<a class="code hl_variable" href="structjsn_1_1param.html#aee90379adb0307effb138f4871edbc5c">value</a>;</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> y = 0; y &lt; in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#ad12fc34ce789bce6c8a05d8a17138534">height</a>; ++y)</div>
+<div class="line">    {</div>
+<div class="line">      <span class="keyword">auto</span> <span class="keyword">const</span>* src = in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a41b55f537e9daf4dea55f3cd584f3933">pixels</a> + y * in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a08f66a6870d87afcd5dc1b60d1019692">stride</a>;</div>
+<div class="line">      <span class="keyword">auto</span>*       dst = out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a41b55f537e9daf4dea55f3cd584f3933">pixels</a> + y * out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a08f66a6870d87afcd5dc1b60d1019692">stride</a>;</div>
+<div class="line"> </div>
+<div class="line">      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; 4 * in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a2474a5474cbff19523a51eb1de01cda4">width</a>; ++i)</div>
+<div class="line">        dst[ i ] = <span class="keyword">static_cast&lt;</span>std::uint8_t<span class="keyword">&gt;</span>(std::min(gain * src[ i ], 255.));</div>
+<div class="line">    }</div>
+<div class="line">  }</div>
+<div class="line"> </div>
+<div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a> gain_params[] = {</div>
+<div class="line">      {<span class="stringliteral">&quot;gain&quot;</span>, 0., 4., 1.}</div>
+<div class="line">  };</div>
+<div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1kernel.html">jsn::kernel</a> gain_kernel =</div>
+<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version.html#ga66006f2fc4ca90666e1b27be6d830271">jsn::interface_version</a>, <span class="stringliteral">&quot;gain&quot;</span>, <a class="code hl_define" href="group__jitsuen__jsn__isa.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a>, 1, gain_params, 1, apply_gain};</div>
+<div class="line">}</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_define" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a>(gain_kernel)</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+Installation</h1>
+<p>The application builds from a clone of the repository:</p>
+<div data-language="sh"></div><div class="fragment"><div class="line">cmake --preset gcc -DJITSUEN_BUILD_KERNELS=ON -DJITSUEN_BUILD_APPLICATION=ON</div>
+<div class="line">cmake --build build/gcc --config Release --target jitsuen-app</div>
+<div class="line">build/gcc/bin/Release/jitsuen</div>
+</div><!-- fragment --><p>The kernel interface can also be fetched by <a class="el" href="setup.html#setup-cpm" title="CPM">CPM</a> or by <a class="el" href="setup.html#setup-fetchcontent" title="FetchContent">FetchContent</a>, or used as an <a class="el" href="setup.html#setup-install" title="Installed package">installed package</a>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+Supported Compilers</h1>
+<p><b>JITSUEN</b> compiles as C++20 with one of these compilers:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Compiler  </th><th class="markdownTableHeadNone">Minimum version  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">GCC  </td><td class="markdownTableBodyNone">15  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Clang  </td><td class="markdownTableBodyNone">22  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Apple Clang  </td><td class="markdownTableBodyNone">macOS 15 default  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">MSVC  </td><td class="markdownTableBodyNone">Visual Studio 2022  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">clang-cl  </td><td class="markdownTableBodyNone">Visual Studio 2022  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+Documentation</h1>
+<p>Every <b>JITSUEN</b> entity is in the namespace <a class="el" href="namespacejsn.html" title="jsn">jsn</a>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+Building and Testing</h1>
+<div data-language="sh"></div><div class="fragment"><div class="line">cmake -S . -B build -G Ninja</div>
+<div class="line">cmake --build build --target jitsuen-test</div>
+<div class="line">ctest --test-dir build</div>
+</div><!-- fragment --><p>The build takes <a class="el" href="testing.html#testing-options" title="CMake options">CMake options</a>, such as <span class="tt">JITSUEN_ENABLE_SANITIZERS</span>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+Contributing</h1>
+<p>Bug reports and feature requests are filed as <a href="https://github.com/jfalcou/jitsuen/issues">issues</a>. Changes are submitted as pull requests, and a pull request follows the <a class="el" href="contributing.html" title="Contributing">contribution guide</a>.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+License</h1>
+<p><b>JITSUEN</b> is distributed under the <a href="https://opensource.org/licenses/BSL-1.0">Boost Software License, Version 1.0</a>:</p>
+<div class="fragment"><div class="line">Boost Software License - Version 1.0 - August 17th, 2003</div>
+<div class="line"> </div>
+<div class="line">Copyright : JITSUEN Project Contributors</div>
+<div class="line"> </div>
+<div class="line">Permission is hereby granted, free of charge, to any person or organization obtaining a copy of</div>
+<div class="line">the software and accompanying documentation covered by this license (the &quot;Software&quot;) to use,</div>
+<div class="line">reproduce, display, distribute, execute, and transmit the Software, and to prepare derivative</div>
+<div class="line">works of the Software, and to permit third-parties to whom the Software is furnished to do so,</div>
+<div class="line">all subject to the following:</div>
+<div class="line"> </div>
+<div class="line">The copyright notices in the Software and this entire statement, including the above license</div>
+<div class="line">grant, this restriction and the following disclaimer, must be included in all copies of the</div>
+<div class="line">Software, in whole or in part, and all derivative works of the Software, unless such copies or</div>
+<div class="line">derivative works are solely in the form of machine-executable object code generated by a source</div>
+<div class="line">language processor.</div>
+<div class="line"> </div>
+<div class="line">THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING</div>
+<div class="line">BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE</div>
+<div class="line">AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE</div>
+<div class="line">SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,</div>
+<div class="line">ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE</div>
+<div class="line">SOFTWARE.</div>
 </div><!-- fragment --> </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

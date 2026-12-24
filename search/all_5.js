@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['inputs_0',['inputs',['../structjsn_1_1kernel.html#aba232800fdc374347a75dcf6de4a5cd2',1,'jsn::kernel']]],
-  ['installing_1',['Installing',['../index.html#install',1,'']]],
-  ['interface_2',['Kernel Interface',['../group__jitsuen__kernels.html',1,'']]],
-  ['interface_5fversion_3',['interface_version',['../group__jitsuen__interface__version_ga47c056d632282ca06ab8296c91aaa63a.html#ga47c056d632282ca06ab8296c91aaa63a',1,'jsn']]],
-  ['isa_4',['isa',['../structjsn_1_1kernel.html#aa6a735ade8c5a99b4355f96c5f5fb29e',1,'jsn::kernel']]]
+  ['features_0',['Features',['../changelog.html#autotoc_md1',1,'Features'],['../index.html#autotoc_md9',1,'Features']]],
+  ['fetchcontent_1',['FetchContent',['../setup.html#setup-fetchcontent',1,'']]],
+  ['first_20program_2',['First program',['../setup.html#setup-first',1,'']]],
+  ['frame_3',['frame',['../structjsn_1_1frame.html',1,'jsn']]],
+  ['function_4',['Processing function',['../tutorial.html#tutorial-process',1,'']]]
 ];

@@ -24,17 +24,14 @@
 */
 var menudata={children:[
 {text:"Main Page",url:"index.html"},
-{text:"Topics",url:"topics.html"},
-{text:"Namespaces",url:"namespaces.html",children:[
-{text:"Namespace List",url:"namespaces.html"},
-{text:"Namespace Members",url:"namespacemembers.html",children:[
-{text:"All",url:"namespacemembers.html"},
-{text:"Variables",url:"namespacemembers_vars.html"},
-{text:"Enumerations",url:"namespacemembers_enum.html"}]}]},
-{text:"Classes",url:"annotated.html",children:[
-{text:"Class List",url:"annotated.html"},
-{text:"Class Index",url:"classes.html"},
-{text:"Class Members",url:"functions.html",children:[
-{text:"All",url:"functions.html"},
-{text:"Functions",url:"functions_func.html"},
-{text:"Variables",url:"functions_vars.html"}]}]}]}
+{text:"Getting Started",url:"setup.html",children:[
+{text:"Installation",url:"setup.html"},
+{text:"Tutorial",url:"tutorial.html"}]},
+{text:"Reference API",url:"group__jitsuen__kernels.html",children:[
+{text:"User Documentation",url:"topics.html"}]},
+{text:"Developer Documentation",url:"testing.html",children:[
+{text:"Testing JITSUEN",url:"testing.html"},
+{text:"Contributing",url:"contributing.html"}]},
+{text:"Informations",url:"changelog.html",children:[
+{text:"Changelog",url:"changelog.html"},
+{text:"License",url:"license.html"}]}]}

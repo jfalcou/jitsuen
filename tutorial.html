@@ -1,0 +1,344 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML header for doxygen 1.16.1-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<!--
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<meta name="description" content="Just In Time For The Show" />
+<link rel="canonical" href="https://jfalcou.github.io/jitsuen/" />
+<meta property="og:title" content="JITSUEN - Just In Time For The Show" />
+<meta property="og:description" content="Just In Time For The Show" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/jitsuen/" />
+<meta property="og:image" content="https://jfalcou.github.io/jitsuen/card.png" />
+<meta property="og:site_name" content="JITSUEN Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="JITSUEN - Just In Time For The Show" />
+<meta name="twitter:description" content="Just In Time For The Show" />
+<meta name="twitter:image" content="https://jfalcou.github.io/jitsuen/card.png" />
+<title>jitsuen: Tutorial</title>
+<link rel="icon" href="logo.svg" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="godbolt-config.js"></script>
+<script type="text/javascript" src="godbolt.js"></script>
+<script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
+<script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
+<script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
+<script type="text/javascript" src="highlight.min.js"></script>
+<script type="text/javascript" src="cmake.min.js"></script>
+<script type="text/javascript" src="copacabana.js"></script>
+<script type="text/javascript">
+  DoxygenAwesomeParagraphLink.init()
+  DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
+  DoxygenAwesomeFragmentCopyButton.init()
+  SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
+  Copacabana.hideImplementationDefined()
+  Copacabana.highlight()
+</script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
+</script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+<link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
+<link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
+<link href="custom.css" rel="stylesheet" type="text/css"/>
+<link href="color.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<a href="https://github.com/jfalcou/jitsuen" class="github-corner" title="View source on GitHub" target="_blank">
+    <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
+    <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
+<style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><a href="index.html"><img alt="Logo" src="logo.svg"/></a></td>
+  <td id="projectalign">
+   <div id="projectname">jitsuen<span id="projectnumber">&#160;v0.1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Search',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tutorial.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Loading...</div>
+<div class="SRStatus" id="Searching">Searching...</div>
+<div class="SRStatus" id="NoMatches">No Matches</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">Tutorial </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__2____w_2jitsuen_2jitsuen_2doc_2tutorial"></a></p>
+<p>A <b>JITSUEN</b> kernel is a function that computes an output frame from an input frame and its parameter values, compiled into a shared library that the application loads at run time. Its source defines the function and a <a class="el" href="structjsn_1_1kernel.html" title="Description of a kernel.">jsn::kernel</a> description, which <a class="el" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a> exports. The kernel built here inverts the frame colors by an amount that an application slider sets.</p>
+<h1 class="doxsection"><a class="anchor" id="tutorial-process"></a>
+Processing function</h1>
+<p>The processing function receives the input frame, the output frame, and the current parameter values.</p>
+<p>A <a class="el" href="structjsn_1_1frame.html" title="Image read or written by a kernel.">jsn::frame</a> has four bytes per pixel: red, green, blue, and alpha. Its row <span class="tt">y</span> starts at <span class="tt">pixels + y * stride</span>, and the stride can exceed four times the width.</p>
+<p>The two frames of a call are of the same width and height, which lets one loop walk both. The function moves each color channel toward its complement by the value of <span class="tt">params[0]</span>, and copies the alpha channel:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;jitsuen/kernel.hpp&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">namespace</span></div>
+<div class="line">{</div>
+<div class="line">  <span class="keywordtype">void</span> invert(<a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a> <span class="keyword">const</span>* in, <a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a>* out, <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a> <span class="keyword">const</span>* params)</div>
+<div class="line">  {</div>
+<div class="line">    <span class="keyword">auto</span> <span class="keyword">const</span> amount = params[ 0 ].<a class="code hl_variable" href="structjsn_1_1param.html#aee90379adb0307effb138f4871edbc5c">value</a>;</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> y = 0; y &lt; in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#ad12fc34ce789bce6c8a05d8a17138534">height</a>; ++y)</div>
+<div class="line">    {</div>
+<div class="line">      <span class="keyword">auto</span> <span class="keyword">const</span>* src = in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a41b55f537e9daf4dea55f3cd584f3933">pixels</a> + y * in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a08f66a6870d87afcd5dc1b60d1019692">stride</a>;</div>
+<div class="line">      <span class="keyword">auto</span>*       dst = out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a41b55f537e9daf4dea55f3cd584f3933">pixels</a> + y * out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a08f66a6870d87afcd5dc1b60d1019692">stride</a>;</div>
+<div class="line"> </div>
+<div class="line">      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> x = 0; x &lt; in-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a2474a5474cbff19523a51eb1de01cda4">width</a>; ++x)</div>
+<div class="line">      {</div>
+<div class="line">        <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; 3; ++c)</div>
+<div class="line">        {</div>
+<div class="line">          <span class="keyword">auto</span> <span class="keyword">const</span> value = src[ 4 * x + c ];</div>
+<div class="line">          dst[ 4 * x + c ] = <span class="keyword">static_cast&lt;</span>std::uint8_t<span class="keyword">&gt;</span>(value + amount * (255 - 2 * value));</div>
+<div class="line">        }</div>
+<div class="line"> </div>
+<div class="line">        dst[ 4 * x + 3 ] = src[ 4 * x + 3 ];</div>
+<div class="line">      }</div>
+<div class="line">    }</div>
+<div class="line">  }</div>
+<div class="line">}</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="tutorial-description"></a>
+Description</h1>
+<p>A <a class="el" href="structjsn_1_1param.html" title="Named value passed to a kernel at each call.">jsn::param</a> gives a parameter its name, its two bounds, and its initial value, and the application shows one slider per parameter.</p>
+<p>A <a class="el" href="structjsn_1_1kernel.html" title="Description of a kernel.">jsn::kernel</a> gives, in this order:</p>
+<ul>
+<li><a class="el" href="group__jitsuen__interface__version.html#ga66006f2fc4ca90666e1b27be6d830271">jsn::interface_version</a>, which the application compares to its own before it reads any other member.</li>
+<li>the kernel name, which the kernel menu shows.</li>
+<li>the name of the build's instruction set, <a class="el" href="group__jitsuen__jsn__isa.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a>.</li>
+<li>the number of frames the kernel reads, 0 or 1.</li>
+<li>a pointer to the parameters, and their number.</li>
+<li>the processing function.</li>
+</ul>
+<p>The description and its parameters are <span class="tt">constexpr</span> objects:</p>
+<div class="fragment"><div class="line"><span class="keyword">namespace</span></div>
+<div class="line">{</div>
+<div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a> invert_params[] = {</div>
+<div class="line">      {<span class="stringliteral">&quot;amount&quot;</span>, 0., 1., 1.}</div>
+<div class="line">  };</div>
+<div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1kernel.html">jsn::kernel</a> invert_kernel =</div>
+<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version.html#ga66006f2fc4ca90666e1b27be6d830271">jsn::interface_version</a>, <span class="stringliteral">&quot;invert&quot;</span>, <a class="code hl_define" href="group__jitsuen__jsn__isa.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a>, 1, invert_params, 1, invert};</div>
+<div class="line">}</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="tutorial-export"></a>
+Export</h1>
+<p>The macro <a class="el" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a> defines the function <span class="tt">jsn_describe</span>, with C linkage, which returns the address of the description. The application finds that function by its name in the library, so a kernel uses the macro once, at global scope:</p>
+<div class="fragment"><div class="line"><a class="code hl_define" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a>(invert_kernel)</div>
+</div><!-- fragment --><dl class="section warning"><dt>Warning</dt><dd>Every object with static storage duration in a kernel must be constant-initialized. The application loads every kernel in its folder, including those built for an instruction set the processor lacks, and a dynamic initialization runs at load time with the instructions of that set.</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="tutorial-testing"></a>
+Testing a kernel</h1>
+<p>A test calls a kernel without the application through <span class="tt">jsn_describe</span>, on frames whose pixels it owns. That function is declared by <a class="el" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a> alone, so the test is compiled in the same translation unit as the kernel, after the macro. This <a href="https://jfalcou.github.io/tts/">TTS</a> test calls the kernel on two pixels with an amount of 1:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#define TTS_MAIN</span></div>
+<div class="line"><span class="preprocessor">#include &lt;tts/tts.hpp&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &lt;array&gt;</span></div>
+<div class="line"> </div>
+<div class="line">TTS_CASE(<span class="stringliteral">&quot;The invert kernel replaces each color channel with its complement&quot;</span>)</div>
+<div class="line">{</div>
+<div class="line">  std::array&lt;std::uint8_t, 8&gt; source = {10, 20, 30, 255, 200, 150, 100, 128};</div>
+<div class="line">  std::array&lt;std::uint8_t, 8&gt; result = {};</div>
+<div class="line"> </div>
+<div class="line">  <a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a>                  in {.pixels = source.data(), .width = 2, .height = 1, .stride = 8};</div>
+<div class="line">  <a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a>                  out {.pixels = result.data(), .width = 2, .height = 1, .stride = 8};</div>
+<div class="line">  <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a>                  params[] = {</div>
+<div class="line">      {<span class="stringliteral">&quot;amount&quot;</span>, 0., 1., 1.}</div>
+<div class="line">  };</div>
+<div class="line"> </div>
+<div class="line">  jsn_describe()-&gt;process(&amp;in, &amp;out, params);</div>
+<div class="line"> </div>
+<div class="line">  TTS_EXPECT((result == std::array&lt;std::uint8_t, 8&gt; {245, 235, 225, 255, 55, 105, 155, 128}));</div>
+<div class="line">};</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="tutorial-generator"></a>
+Kernels without input</h1>
+<p>When its description declares 0 input frames, a kernel computes its frame from its parameters alone, and receives a null input frame. The application then requests no frame from its source. This kernel ramps its red channel along each row and its green channel along each column, and takes its blue channel from its parameter. Its test follows it in the same file:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#define TTS_MAIN</span></div>
+<div class="line"><span class="preprocessor">#include &lt;jitsuen/kernel.hpp&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;tts/tts.hpp&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;array&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keyword">namespace</span></div>
+<div class="line">{</div>
+<div class="line">  <span class="keywordtype">void</span> gradient(<a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a> <span class="keyword">const</span>*, <a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a>* out, <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a> <span class="keyword">const</span>* params)</div>
+<div class="line">  {</div>
+<div class="line">    <span class="keyword">auto</span> <span class="keyword">const</span> blue   = <span class="keyword">static_cast&lt;</span>std::uint8_t<span class="keyword">&gt;</span>(params[ 0 ].<a class="code hl_variable" href="structjsn_1_1param.html#aee90379adb0307effb138f4871edbc5c">value</a>);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keyword">auto</span> <span class="keyword">const</span> last_x = std::max(out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a2474a5474cbff19523a51eb1de01cda4">width</a> - 1, 1);</div>
+<div class="line">    <span class="keyword">auto</span> <span class="keyword">const</span> last_y = std::max(out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#ad12fc34ce789bce6c8a05d8a17138534">height</a> - 1, 1);</div>
+<div class="line"> </div>
+<div class="line">    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> y = 0; y &lt; out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#ad12fc34ce789bce6c8a05d8a17138534">height</a>; ++y)</div>
+<div class="line">    {</div>
+<div class="line">      <span class="keyword">auto</span>* dst = out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a41b55f537e9daf4dea55f3cd584f3933">pixels</a> + y * out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a08f66a6870d87afcd5dc1b60d1019692">stride</a>;</div>
+<div class="line"> </div>
+<div class="line">      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> x = 0; x &lt; out-&gt;<a class="code hl_variable" href="structjsn_1_1frame.html#a2474a5474cbff19523a51eb1de01cda4">width</a>; ++x)</div>
+<div class="line">      {</div>
+<div class="line">        dst[ 4 * x + 0 ] = <span class="keyword">static_cast&lt;</span>std::uint8_t<span class="keyword">&gt;</span>(255 * x / last_x);</div>
+<div class="line">        dst[ 4 * x + 1 ] = <span class="keyword">static_cast&lt;</span>std::uint8_t<span class="keyword">&gt;</span>(255 * y / last_y);</div>
+<div class="line">        dst[ 4 * x + 2 ] = blue;</div>
+<div class="line">        dst[ 4 * x + 3 ] = 255;</div>
+<div class="line">      }</div>
+<div class="line">    }</div>
+<div class="line">  }</div>
+<div class="line"> </div>
+<div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a> gradient_params[] = {</div>
+<div class="line">      {<span class="stringliteral">&quot;blue&quot;</span>, 0., 255., 128.}</div>
+<div class="line">  };</div>
+<div class="line">  <span class="comment">// No input frame: the kernel computes its frame from its parameters alone</span></div>
+<div class="line">  <span class="keyword">constexpr</span> <a class="code hl_struct" href="structjsn_1_1kernel.html">jsn::kernel</a> gradient_kernel =</div>
+<div class="line">      {<a class="code hl_variable" href="group__jitsuen__interface__version.html#ga66006f2fc4ca90666e1b27be6d830271">jsn::interface_version</a>, <span class="stringliteral">&quot;gradient&quot;</span>, <a class="code hl_define" href="group__jitsuen__jsn__isa.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a>, 0, gradient_params, 1, gradient};</div>
+<div class="line">}</div>
+<div class="line"> </div>
+<div class="line"><a class="code hl_define" href="group__jitsuen__jsn__kernel.html#ga2260fe8d0da821d42195b9229b46fd63">JSN_KERNEL</a>(gradient_kernel)</div>
+<div class="line"> </div>
+<div class="line">TTS_CASE(<span class="stringliteral">&quot;The gradient kernel draws its frame without an input frame&quot;</span>)</div>
+<div class="line">{</div>
+<div class="line">  std::array&lt;std::uint8_t, 16&gt; result = {};</div>
+<div class="line">  <a class="code hl_struct" href="structjsn_1_1frame.html">jsn::frame</a>                   out {.pixels = result.data(), .width = 2, .height = 2, .stride = 8};</div>
+<div class="line">  <a class="code hl_struct" href="structjsn_1_1param.html">jsn::param</a>                   params[] = {</div>
+<div class="line">      {<span class="stringliteral">&quot;blue&quot;</span>, 0., 255., 64.}</div>
+<div class="line">  };</div>
+<div class="line"> </div>
+<div class="line">  jsn_describe()-&gt;process(<span class="keyword">nullptr</span>, &amp;out, params);</div>
+<div class="line"> </div>
+<div class="line">  TTS_EXPECT((result == std::array&lt;std::uint8_t, 16&gt; {</div>
+<div class="line">                            0, 0, 64, 255, 255, 0, 64, 255, 0, 255, 64, 255, 255, 255, 64, 255}));</div>
+<div class="line">};</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="tutorial-isa"></a>
+Instruction sets</h1>
+<p>With <span class="tt">JITSUEN_BUILD_KERNELS</span> set to <span class="tt">ON</span>, each source of the repository folder <span class="tt">kernels/</span> is compiled once per entry of the CMake list <span class="tt">JITSUEN_KERNEL_ISA</span>, without a new configure step after a source is added. An entry is a name, or a name and the compiler options of its instruction set. On x86-64, the default list depends on the compiler:</p>
+<ul>
+<li>g++ and clang: <span class="tt">sse2=-march=x86-64</span>, <span class="tt">avx2=-march=x86-64-v3</span>, and <span class="tt">avx512=-march=x86-64-v4</span>.</li>
+<li>MSVC: <span class="tt">sse2</span>, <span class="tt">avx2=/arch:AVX2</span>, and <span class="tt">avx512=/arch:AVX512</span>.</li>
+</ul>
+<p>Other processors only have the default entry <span class="tt">generic</span>, without options.</p>
+<p>Each build defines <a class="el" href="group__jitsuen__jsn__isa.html#gab550887a2d77d6bd3b9db2d96708dcfb">JSN_ISA</a> as its entry name. It writes the library <span class="tt">&lt;source&gt;_&lt;name&gt;</span> in the folder <span class="tt">bin/&lt;configuration&gt;/kernels</span> of the build tree, where the application reads its kernels. The library suffix is <span class="tt">.so</span>, or <span class="tt">.dll</span> on Windows. The target <span class="tt">jitsuen-kernels</span> builds every kernel, here for SSE2 and for the build machine's processor:</p>
+<div data-language="bash"></div><div class="fragment"><div class="line">cmake --preset gcc -DJITSUEN_BUILD_KERNELS=ON &quot;-DJITSUEN_KERNEL_ISA=sse2=-march=x86-64;native=-march=native&quot;</div>
+<div class="line">cmake --build build/gcc --config Release --target jitsuen-kernels</div>
+</div><!-- fragment --><dl class="section warning"><dt>Warning</dt><dd>The application checks processor support for the instruction sets named <span class="tt">sse2</span>, <span class="tt">avx2</span>, and <span class="tt">avx512</span> alone. It calls a kernel built for any other instruction set, whether the processor supports that set or not.</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="tutorial-loading"></a>
+Loading a kernel</h1>
+<p><a class="el" href="classjsn_1_1library.html" title="Kernel loaded from a file.">jsn::library</a> loads a kernel from its file. Its status is <a class="el" href="group__jitsuen__loader.html#gga2b14e1624e16eaf34f0b43e65a21d10ea2430fe39e225818bd957ed4cb53eb770" title="The kernel is loaded and its description is readable.">jsn::load_status::loaded</a> when the library defines <span class="tt">jsn_describe</span> and the kernel was built for the current <a class="el" href="group__jitsuen__interface__version.html#ga66006f2fc4ca90666e1b27be6d830271">jsn::interface_version</a>. A <span class="tt">library</span> with that status also converts to <span class="tt">true</span>. The description that <a class="el" href="classjsn_1_1library.html#aa7000a4a0bea21c9e6a08a36e8c41749" title="Description of the kernel.">jsn::library::description</a> returns stays valid while the library is loaded. This program loads the AVX2 build of the gain kernel, or the file its command line names:</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;jitsuen/loader.hpp&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"> </div>
+<div class="line"><span class="keywordtype">int</span> main(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>** argv)</div>
+<div class="line">{</div>
+<div class="line">  <span class="comment">// The AVX2 build of the gain kernel, unless the command line names another file</span></div>
+<div class="line">  <a class="code hl_class" href="classjsn_1_1library.html">jsn::library</a> gain {argc &gt; 1 ? argv[ 1 ] : <span class="stringliteral">&quot;gain_avx2.so&quot;</span>};</div>
+<div class="line"> </div>
+<div class="line">  <span class="keywordflow">if</span>(gain) std::cout &lt;&lt; gain.<a class="code hl_function" href="classjsn_1_1library.html#aa7000a4a0bea21c9e6a08a36e8c41749">description</a>()-&gt;<a class="code hl_variable" href="structjsn_1_1kernel.html#a5f1de76dd5d451949e12c0fbc966ca70">name</a> &lt;&lt; <span class="stringliteral">&quot; for &quot;</span> &lt;&lt; gain.<a class="code hl_function" href="classjsn_1_1library.html#aa7000a4a0bea21c9e6a08a36e8c41749">description</a>()-&gt;<a class="code hl_variable" href="structjsn_1_1kernel.html#a1590e82d70c6554e8e14efb863011cf7">isa</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  <span class="keywordflow">else</span> std::cout &lt;&lt; <span class="stringliteral">&quot;no kernel loaded\n&quot;</span>;</div>
+<div class="line">}</div>
+</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- PageDoc -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<!-- HTML footer for doxygen 1.8.20-->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+  </ul>
+</div>
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</div> <!-- DOXYSTRAP RELATED -->
+</body>
+</html>

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['width_0',['width',['../structjsn_1_1frame.html#a003c41a376884c9a64fc0785b5bc623a',1,'jsn::frame']]]
+  ['width_0',['width',['../structjsn_1_1frame.html#a2474a5474cbff19523a51eb1de01cda4',1,'jsn::frame']]]
 ];

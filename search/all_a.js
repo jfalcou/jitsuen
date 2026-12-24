@@ -1,6 +1,8 @@
 var searchData=
 [
-  ['name_0',['name',['../structjsn_1_1param.html#a9e4ed8354ace92fca9064676ca39069e',1,'jsn::param::name'],['../structjsn_1_1kernel.html#a6d75e3d12f92bbec13b71e74610b775f',1,'jsn::kernel::name']]],
-  ['no_5fdescription_1',['no_description',['../group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2bbf61b128464299a84ba3921dfd0883',1,'jsn']]],
-  ['no_5flibrary_2',['no_library',['../group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb',1,'jsn']]]
+  ['kernel_0',['kernel',['../structjsn_1_1kernel.html',1,'kernel'],['../tutorial.html#tutorial-loading',1,'Loading a kernel'],['../tutorial.html#tutorial-testing',1,'Testing a kernel']]],
+  ['kernel_20interface_1',['Kernel Interface',['../group__jitsuen__kernels.html',1,'']]],
+  ['kernel_20interface_2',['Kernel interface',['../setup.html#setup-interface',1,'']]],
+  ['kernel_20loading_3',['Kernel Loading',['../group__jitsuen__loader.html',1,'']]],
+  ['kernels_20without_20input_4',['Kernels without input',['../tutorial.html#tutorial-generator',1,'']]]
 ];

@@ -1,3 +1,7 @@
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML header for doxygen 1.16.1-->
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
@@ -6,7 +10,24 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>jitsuen: jsn::library Class Reference</title>
+<!--
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
+<meta name="description" content="Just In Time For The Show" />
+<link rel="canonical" href="https://jfalcou.github.io/jitsuen/" />
+<meta property="og:title" content="JITSUEN - Just In Time For The Show" />
+<meta property="og:description" content="Just In Time For The Show" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jfalcou.github.io/jitsuen/" />
+<meta property="og:image" content="https://jfalcou.github.io/jitsuen/card.png" />
+<meta property="og:site_name" content="JITSUEN Documentation" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="JITSUEN - Just In Time For The Show" />
+<meta name="twitter:description" content="Just In Time For The Show" />
+<meta name="twitter:image" content="https://jfalcou.github.io/jitsuen/card.png" />
+<title>jitsuen: library Class Reference</title>
 <link rel="icon" href="logo.svg" type="image/x-icon" />
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
@@ -16,12 +37,14 @@
 <script type="text/javascript" src="doxygen-awesome-fragment-copy-button.js"></script>
 <script type="text/javascript" src="doxygen-awesome-paragraph-link.js"></script>
 <script type="text/javascript" src="doxygen-awesome-tabs.js"></script>
+<script type="text/javascript" src="doxygen-awesome-darkmode-toggle.js"></script>
 <script type="text/javascript" src="highlight.min.js"></script>
 <script type="text/javascript" src="cmake.min.js"></script>
 <script type="text/javascript" src="copacabana.js"></script>
 <script type="text/javascript">
   DoxygenAwesomeParagraphLink.init()
   DoxygenAwesomeTabs.init()
+  DoxygenAwesomeDarkModeToggle.init()
   DoxygenAwesomeFragmentCopyButton.init()
   SendToGodbolt.init(GODBOLT_LIBRARIES, GODBOLT_COMPILER, GODBOLT_OPTIONS)
   Copacabana.hideImplementationDefined()
@@ -34,13 +57,15 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-  extensions: ["tex2jax.js"],
-  jax: ["input/TeX","output/HTML-CSS"],
-});
+<script type="text/javascript">
+window.MathJax = {
+  options: {
+    ignoreHtmlClass: 'tex2jax_ignore',
+    processHtmlClass: 'tex2jax_process'
+  }
+};
 </script>
-<script type="text/javascript" async="async" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js"></script>
+<script type="text/javascript" id="MathJax-script" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 <link href="doxygen.css" rel="stylesheet" type="text/css" />
 <link href="doxygen-awesome.css" rel="stylesheet" type="text/css"/>
 <link href="doxygen-awesome-sidebar-only.css" rel="stylesheet" type="text/css"/>
@@ -48,6 +73,10 @@ MathJax.Hub.Config({
 <link href="color.css" rel="stylesheet" type="text/css"/>
 </head>
 <body>
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <a href="https://github.com/jfalcou/jitsuen" class="github-corner" title="View source on GitHub" target="_blank">
     <svg viewBox="0 0 250 250" width="40" height="40" style="position: absolute; top: 0; border: 0; right: 0; z-index: 99;" aria-hidden="true">
     <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
@@ -61,7 +90,6 @@ MathJax.Hub.Config({
   <td id="projectalign">
    <div id="projectname">jitsuen<span id="projectnumber">&#160;v0.1.0</span>
    </div>
-   <div id="projectbrief">Just In Time For The Show</div>
   </td>
  </tr>
  </tbody>
@@ -125,52 +153,16 @@ $(function(){initNavTree('classjsn_1_1library.html','','classjsn_1_1library-memb
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="classjsn_1_1library-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">jsn::library Class Reference<div class="ingroups"><a class="el" href="group__jitsuen__loader.html">Kernel Loading</a></div></div></div>
+  <div class="headertitle"><div class="title">library Class Reference<div class="ingroups"><a class="el" href="group__jitsuen__loader.html">Kernel Loading</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-
-<p>Kernel loaded from a file.  
- <a href="#details">More...</a></p>
-
-<p><code>#include &lt;jitsuen/loader.hpp&gt;</code></p>
-<table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
-Public Member Functions</h2></td></tr>
-<tr class="memitem:af76997603972407a6ad478673e0762b7" id="r_af76997603972407a6ad478673e0762b7"><td class="memItemLeft"><a class="el" href="structjsn_1_1kernel.html">kernel</a> const *&#160;</td><td class="memItemRight"><a class="el" href="classjsn_1_1library_af76997603972407a6ad478673e0762b7.html#af76997603972407a6ad478673e0762b7">description</a> () const noexcept</td></tr>
-<tr class="memdesc:af76997603972407a6ad478673e0762b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of the kernel.  <br /></td></tr>
-<tr class="memitem:a9eed5d941efb9d9fda208b069c2aa637" id="r_a9eed5d941efb9d9fda208b069c2aa637"><td class="memItemLeft"><a id="a9eed5d941efb9d9fda208b069c2aa637" name="a9eed5d941efb9d9fda208b069c2aa637"></a>
-&#160;</td><td class="memItemRight"><b>library</b> () noexcept=default</td></tr>
-<tr class="memdesc:a9eed5d941efb9d9fda208b069c2aa637"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <span class="tt"><a class="el" href="classjsn_1_1library.html" title="Kernel loaded from a file.">library</a></span> without a kernel, whose status is <a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2d118b2e0860f169b66dac15489420eb" title="The system loaded no library from the file.">jsn::load_status::no_library</a>. <br /></td></tr>
-<tr class="memitem:a366455543ecda4b53049bf2de6e74b6e" id="r_a366455543ecda4b53049bf2de6e74b6e"><td class="memItemLeft"><a id="a366455543ecda4b53049bf2de6e74b6e" name="a366455543ecda4b53049bf2de6e74b6e"></a>
-&#160;</td><td class="memItemRight"><b>library</b> (library &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:a366455543ecda4b53049bf2de6e74b6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the kernel of <span class="tt">other</span>, which is left without one. <br /></td></tr>
-<tr class="memitem:ad698b559788a94997c97e83ad7abe59f" id="r_ad698b559788a94997c97e83ad7abe59f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="classjsn_1_1library_ad698b559788a94997c97e83ad7abe59f.html#ad698b559788a94997c97e83ad7abe59f">library</a> (std::filesystem::path const &amp;file)</td></tr>
-<tr class="memdesc:ad698b559788a94997c97e83ad7abe59f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a kernel from a file.  <br /></td></tr>
-<tr class="memitem:a1268cf3f0aa742669b6392b2aee71151" id="r_a1268cf3f0aa742669b6392b2aee71151"><td class="memItemLeft"><a id="a1268cf3f0aa742669b6392b2aee71151" name="a1268cf3f0aa742669b6392b2aee71151"></a>
-&#160;</td><td class="memItemRight"><b>operator bool</b> () const noexcept</td></tr>
-<tr class="memdesc:a1268cf3f0aa742669b6392b2aee71151"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether <a class="el" href="#adb297fe861d4a489698d3972758fddf1" title="Outcome of the loading.">status()</a> is <a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#ggabaf4ca45a7a3962c921f13cef3ebb4a9a2430fe39e225818bd957ed4cb53eb770" title="The kernel is loaded and its description is readable.">jsn::load_status::loaded</a>. <br /></td></tr>
-<tr class="memitem:abb90dbc7d32791a300a827c7d4d38fc8" id="r_abb90dbc7d32791a300a827c7d4d38fc8"><td class="memItemLeft"><a id="abb90dbc7d32791a300a827c7d4d38fc8" name="abb90dbc7d32791a300a827c7d4d38fc8"></a>
-<a class="el" href="#a9eed5d941efb9d9fda208b069c2aa637">library</a> &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (<a class="el" href="#a9eed5d941efb9d9fda208b069c2aa637">library</a> &amp;&amp;other) noexcept</td></tr>
-<tr class="memdesc:abb90dbc7d32791a300a827c7d4d38fc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the shared library, then takes the kernel of <span class="tt">other</span>, which is left without one. <br /></td></tr>
-<tr class="memitem:adb297fe861d4a489698d3972758fddf1" id="r_adb297fe861d4a489698d3972758fddf1"><td class="memItemLeft"><a id="adb297fe861d4a489698d3972758fddf1" name="adb297fe861d4a489698d3972758fddf1"></a>
-<a class="el" href="group__jitsuen__loader_gabaf4ca45a7a3962c921f13cef3ebb4a9.html#gabaf4ca45a7a3962c921f13cef3ebb4a9">load_status</a>&#160;</td><td class="memItemRight"><b>status</b> () const noexcept</td></tr>
-<tr class="memdesc:adb297fe861d4a489698d3972758fddf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Outcome of the loading. <br /></td></tr>
-<tr class="memitem:a94ce0b99087dac1411964d0a383cb066" id="r_a94ce0b99087dac1411964d0a383cb066"><td class="memItemLeft"><a id="a94ce0b99087dac1411964d0a383cb066" name="a94ce0b99087dac1411964d0a383cb066"></a>
-&#160;</td><td class="memItemRight"><b>~library</b> ()</td></tr>
-<tr class="memdesc:a94ce0b99087dac1411964d0a383cb066"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the shared library. <br /></td></tr>
-</table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Kernel loaded from a file. </p>
 <p>A <span class="tt"><a class="el" href="classjsn_1_1library.html" title="Kernel loaded from a file.">library</a></span> loads a kernel's shared library and releases it when destroyed. The system unloads a shared library when the last <span class="tt"><a class="el" href="classjsn_1_1library.html" title="Kernel loaded from a file.">library</a></span> loaded from its file releases it. A <span class="tt"><a class="el" href="classjsn_1_1library.html" title="Kernel loaded from a file.">library</a></span> is movable and not copyable.</p>
-<h2 class="groupheader">Example </h2>
-<div class="fragment"><div class="line"><span class="comment">//======================================================================================================================</span></div>
-<div class="line"><span class="comment">/*</span></div>
-<div class="line"><span class="comment">  JITSUEN - Just In Time For The Show</span></div>
-<div class="line"><span class="comment">  Copyright : JITSUEN Project Contributors</span></div>
-<div class="line"><span class="comment">  SPDX-License-Identifier: BSL-1.0</span></div>
-<div class="line"><span class="comment">*/</span></div>
-<div class="line"><span class="comment">//======================================================================================================================</span></div>
-<div class="line"><span class="preprocessor">#include &lt;jitsuen/loader.hpp&gt;</span></div>
+<h2 class="groupheader">Header file </h2>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;jitsuen/loader.hpp&gt;</span></div>
+</div><!-- fragment --><h2 class="groupheader">Example </h2>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;jitsuen/loader.hpp&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"> </div>
@@ -179,16 +171,107 @@ Public Member Functions</h2></td></tr>
 <div class="line">  <span class="comment">// The AVX2 build of the gain kernel, unless the command line names another file</span></div>
 <div class="line">  <a class="code hl_class" href="classjsn_1_1library.html">jsn::library</a> gain {argc &gt; 1 ? argv[ 1 ] : <span class="stringliteral">&quot;gain_avx2.so&quot;</span>};</div>
 <div class="line"> </div>
-<div class="line">  <span class="keywordflow">if</span>(gain) std::cout &lt;&lt; gain.<a class="code hl_function" href="classjsn_1_1library_af76997603972407a6ad478673e0762b7.html#af76997603972407a6ad478673e0762b7">description</a>()-&gt;<a class="code hl_variable" href="structjsn_1_1kernel.html#a6d75e3d12f92bbec13b71e74610b775f">name</a> &lt;&lt; <span class="stringliteral">&quot; for &quot;</span> &lt;&lt; gain.<a class="code hl_function" href="classjsn_1_1library_af76997603972407a6ad478673e0762b7.html#af76997603972407a6ad478673e0762b7">description</a>()-&gt;<a class="code hl_variable" href="structjsn_1_1kernel.html#aa6a735ade8c5a99b4355f96c5f5fb29e">isa</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">  <span class="keywordflow">if</span>(gain) std::cout &lt;&lt; gain.<a class="code hl_function" href="#aa7000a4a0bea21c9e6a08a36e8c41749">description</a>()-&gt;<a class="code hl_variable" href="structjsn_1_1kernel.html#a5f1de76dd5d451949e12c0fbc966ca70">name</a> &lt;&lt; <span class="stringliteral">&quot; for &quot;</span> &lt;&lt; gain.<a class="code hl_function" href="#aa7000a4a0bea21c9e6a08a36e8c41749">description</a>()-&gt;<a class="code hl_variable" href="structjsn_1_1kernel.html#a1590e82d70c6554e8e14efb863011cf7">isa</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">  <span class="keywordflow">else</span> std::cout &lt;&lt; <span class="stringliteral">&quot;no kernel loaded\n&quot;</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="aclassjsn_1_1library_af76997603972407a6ad478673e0762b7_html_af76997603972407a6ad478673e0762b7"><div class="ttname"><a href="classjsn_1_1library_af76997603972407a6ad478673e0762b7.html#af76997603972407a6ad478673e0762b7">jsn::library::description</a></div><div class="ttdeci">kernel const * description() const noexcept</div><div class="ttdoc">Description of the kernel.</div><div class="ttdef"><b>Definition</b> loader.hpp:130</div></div>
-<div class="ttc" id="aclassjsn_1_1library_html"><div class="ttname"><a href="classjsn_1_1library.html">jsn::library</a></div><div class="ttdoc">Kernel loaded from a file.</div><div class="ttdef"><b>Definition</b> loader.hpp:58</div></div>
-<div class="ttc" id="astructjsn_1_1kernel_html_a6d75e3d12f92bbec13b71e74610b775f"><div class="ttname"><a href="structjsn_1_1kernel.html#a6d75e3d12f92bbec13b71e74610b775f">jsn::kernel::name</a></div><div class="ttdeci">char const  * name</div><div class="ttdoc">Name of the kernel.</div><div class="ttdef"><b>Definition</b> kernel.hpp:70</div></div>
-<div class="ttc" id="astructjsn_1_1kernel_html_aa6a735ade8c5a99b4355f96c5f5fb29e"><div class="ttname"><a href="structjsn_1_1kernel.html#aa6a735ade8c5a99b4355f96c5f5fb29e">jsn::kernel::isa</a></div><div class="ttdeci">char const  * isa</div><div class="ttdoc">Name of the instruction set the kernel is built for.</div><div class="ttdef"><b>Definition</b> kernel.hpp:71</div></div>
-</div><!-- fragment --> </div></div><!-- contents -->
+</div><!-- fragment --> </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a73a39aacca17c0311425a55d9545175e" id="r_a73a39aacca17c0311425a55d9545175e"><td class="memItemLeft"><a id="a73a39aacca17c0311425a55d9545175e" name="a73a39aacca17c0311425a55d9545175e"></a>
+&#160;</td><td class="memItemRight"><b>library</b> () noexcept=default</td></tr>
+<tr class="memdesc:a73a39aacca17c0311425a55d9545175e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <span class="tt"><a class="el" href="classjsn_1_1library.html" title="Kernel loaded from a file.">library</a></span> without a kernel, whose status is <a class="el" href="group__jitsuen__loader.html#gga2b14e1624e16eaf34f0b43e65a21d10ea2d118b2e0860f169b66dac15489420eb" title="The system loaded no library from the file.">jsn::load_status::no_library</a>. <br /></td></tr>
+<tr class="memitem:ae6350abb48e8fdbc5cd52a690e57070b" id="r_ae6350abb48e8fdbc5cd52a690e57070b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae6350abb48e8fdbc5cd52a690e57070b">library</a> (std::filesystem::path const &amp;file)</td></tr>
+<tr class="memdesc:ae6350abb48e8fdbc5cd52a690e57070b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a kernel from a file.  <br /></td></tr>
+<tr class="memitem:acf177872df9aa5f79ab81d99435206f8" id="r_acf177872df9aa5f79ab81d99435206f8"><td class="memItemLeft"><a id="acf177872df9aa5f79ab81d99435206f8" name="acf177872df9aa5f79ab81d99435206f8"></a>
+&#160;</td><td class="memItemRight"><b>library</b> (library &amp;&amp;other) noexcept</td></tr>
+<tr class="memdesc:acf177872df9aa5f79ab81d99435206f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Takes the kernel of <span class="tt">other</span>, which is left without one. <br /></td></tr>
+<tr class="memitem:a3f42d04da818624806b06b05c06595c2" id="r_a3f42d04da818624806b06b05c06595c2"><td class="memItemLeft"><a id="a3f42d04da818624806b06b05c06595c2" name="a3f42d04da818624806b06b05c06595c2"></a>
+<a class="el" href="#a73a39aacca17c0311425a55d9545175e">library</a> &amp;&#160;</td><td class="memItemRight"><b>operator=</b> (<a class="el" href="#a73a39aacca17c0311425a55d9545175e">library</a> &amp;&amp;other) noexcept</td></tr>
+<tr class="memdesc:a3f42d04da818624806b06b05c06595c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the shared library, then takes the kernel of <span class="tt">other</span>, which is left without one. <br /></td></tr>
+<tr class="memitem:a8c1205b2592a9339e753cc38f13220c4" id="r_a8c1205b2592a9339e753cc38f13220c4"><td class="memItemLeft"><a id="a8c1205b2592a9339e753cc38f13220c4" name="a8c1205b2592a9339e753cc38f13220c4"></a>
+&#160;</td><td class="memItemRight"><b>~library</b> ()</td></tr>
+<tr class="memdesc:a8c1205b2592a9339e753cc38f13220c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the shared library. <br /></td></tr>
+<tr class="memitem:a94e9f488bde1decad8ff6d12bed79c93" id="r_a94e9f488bde1decad8ff6d12bed79c93"><td class="memItemLeft"><a id="a94e9f488bde1decad8ff6d12bed79c93" name="a94e9f488bde1decad8ff6d12bed79c93"></a>
+<a class="el" href="group__jitsuen__loader.html#ga2b14e1624e16eaf34f0b43e65a21d10e">load_status</a>&#160;</td><td class="memItemRight"><b>status</b> () const noexcept</td></tr>
+<tr class="memdesc:a94e9f488bde1decad8ff6d12bed79c93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Outcome of the loading. <br /></td></tr>
+<tr class="memitem:a420e60e9788bfa3b52aa3aab72ea3a5e" id="r_a420e60e9788bfa3b52aa3aab72ea3a5e"><td class="memItemLeft"><a id="a420e60e9788bfa3b52aa3aab72ea3a5e" name="a420e60e9788bfa3b52aa3aab72ea3a5e"></a>
+&#160;</td><td class="memItemRight"><b>operator bool</b> () const noexcept</td></tr>
+<tr class="memdesc:a420e60e9788bfa3b52aa3aab72ea3a5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether <a class="el" href="#a94e9f488bde1decad8ff6d12bed79c93" title="Outcome of the loading.">status()</a> is <a class="el" href="group__jitsuen__loader.html#gga2b14e1624e16eaf34f0b43e65a21d10ea2430fe39e225818bd957ed4cb53eb770" title="The kernel is loaded and its description is readable.">jsn::load_status::loaded</a>. <br /></td></tr>
+<tr class="memitem:aa7000a4a0bea21c9e6a08a36e8c41749" id="r_aa7000a4a0bea21c9e6a08a36e8c41749"><td class="memItemLeft"><a class="el" href="structjsn_1_1kernel.html">kernel</a> const *&#160;</td><td class="memItemRight"><a class="el" href="#aa7000a4a0bea21c9e6a08a36e8c41749">description</a> () const noexcept</td></tr>
+<tr class="memdesc:aa7000a4a0bea21c9e6a08a36e8c41749"><td class="mdescLeft">&#160;</td><td class="mdescRight">Description of the kernel.  <br /></td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ae6350abb48e8fdbc5cd52a690e57070b" name="ae6350abb48e8fdbc5cd52a690e57070b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6350abb48e8fdbc5cd52a690e57070b">&#9670;&#160;</a></span>library()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">library </td>
+          <td>(</td>
+          <td class="paramtype">std::filesystem::path const &amp;</td>          <td class="paramname"><span class="paramname"><em>file</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Loads a kernel from a file. </p>
+<p>A relative path is resolved against the current directory. The shared library is released before the constructor returns, unless the status is <a class="el" href="group__jitsuen__loader.html#gga2b14e1624e16eaf34f0b43e65a21d10ea2430fe39e225818bd957ed4cb53eb770" title="The kernel is loaded and its description is readable.">jsn::load_status::loaded</a>.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">file</td><td>Path of the kernel's shared library </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="aa7000a4a0bea21c9e6a08a36e8c41749" name="aa7000a4a0bea21c9e6a08a36e8c41749"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7000a4a0bea21c9e6a08a36e8c41749">&#9670;&#160;</a></span>description()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structjsn_1_1kernel.html">kernel</a> const  * description </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Description of the kernel. </p>
+<p>The description is valid until the system unloads the shared library.</p>
+<dl class="section return"><dt>Returns</dt><dd>The description, or null when <a class="el" href="#a94e9f488bde1decad8ff6d12bed79c93" title="Outcome of the loading.">status()</a> is not <a class="el" href="group__jitsuen__loader.html#gga2b14e1624e16eaf34f0b43e65a21d10ea2430fe39e225818bd957ed4cb53eb770" title="The kernel is loaded and its description is readable.">jsn::load_status::loaded</a> </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
+<!--
+  SPDX-FileCopyrightText: Copacabana Project Contributors
+  SPDX-License-Identifier: BSL-1.0
+-->
 <!-- HTML footer for doxygen 1.8.20-->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->

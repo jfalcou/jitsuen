@@ -25,32 +25,28 @@
 var NAVTREE =
 [
   [ "jitsuen", "index.html", [
-    [ "Getting started", "index.html#start", null ],
-    [ "Installing", "index.html#install", null ],
-    [ "Topics", "topics.html", "topics" ],
-    [ "Namespaces", "namespaces.html", [
-      [ "Namespace List", "namespaces.html", "namespaces_dup" ],
-      [ "Namespace Members", "namespacemembers.html", [
-        [ "All", "namespacemembers.html", null ],
-        [ "Variables", "namespacemembers_vars.html", null ],
-        [ "Enumerations", "namespacemembers_enum.html", null ]
-      ] ]
+    [ "Introduction", "index.html", "index" ],
+    [ "Getting Started", "setup.html", [
+      [ "Installation", "setup.html", null ],
+      [ "Tutorial", "tutorial.html", null ]
     ] ],
-    [ "Classes", "annotated.html", [
-      [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
-      [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ],
-        [ "Variables", "functions_vars.html", null ]
-      ] ]
+    [ "Reference API", "group__jitsuen__kernels.html", [
+      [ "User Documentation", "topics.html", "topics" ]
+    ] ],
+    [ "Developer Documentation", "testing.html", [
+      [ "Testing JITSUEN", "testing.html", null ],
+      [ "Contributing", "contributing.html", null ]
+    ] ],
+    [ "Informations", "changelog.html", [
+      [ "Changelog", "changelog.html", null ],
+      [ "License", "license.html", null ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"annotated.html"
+"changelog.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

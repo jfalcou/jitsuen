@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['value_0',['value',['../structjsn_1_1param.html#acd2c3cb45e867b29b72f7e5e7fe6d7bb',1,'jsn::param']]],
-  ['version_1',['version',['../structjsn_1_1kernel.html#a3001eeb6df1176cc889e2d2191fe4e2b',1,'jsn::kernel::version'],['../namespacejsn.html#ae60b8083e78de1225267e442bbae047d',1,'jsn::version']]]
+  ['operator_20bool_0',['operator bool',['../classjsn_1_1library.html#a420e60e9788bfa3b52aa3aab72ea3a5e',1,'jsn::library']]],
+  ['operator_3c_3d_3e_1',['operator&lt;=&gt;',['../structjsn_1_1version__type.html#ae037622c2caf4c770bb285d20d064054',1,'jsn::version_type']]],
+  ['operator_3d_2',['operator=',['../classjsn_1_1library.html#a3f42d04da818624806b06b05c06595c2',1,'jsn::library']]],
+  ['options_3',['CMake options',['../testing.html#testing-options',1,'']]]
 ];
