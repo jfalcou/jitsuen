@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  JITSUEN - Just In Time For The Show
-  Copyright : JITSUEN Project Contributors
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -9,31 +8,22 @@
 
 #include <cstdint>
 
-//======================================================================================================================
-//! @defgroup jitsuen_kernels Kernel Interface
-//! @brief Types and macro describing a kernel to the application
-//!
-//! A kernel is a shared library loaded at run time. Its source defines one object of type
-//! jsn::kernel and exports it with #JSN_KERNEL.
-//!
-//! Every member of these types is a pointer, an integer, or a floating-point value, so a kernel and
-//! the application can come from two compilers.
-//======================================================================================================================
-
 namespace jsn
 {
-  //! @defgroup jitsuen_interface_version jsn::interface_version
-  //! @ingroup jitsuen_kernels
-  //! @brief Version of the kernel interface
-
   //! @ingroup jitsuen_interface_version
   //!
   //! `jsn::interface_version` is the value a kernel writes in jsn::kernel::version. It changes
-  //! with the layout of the types of the interface, and the application refuses a kernel whose
+  //! with the layout of the interface types, and the application refuses a kernel whose
   //! version differs from its own.
   //!
+  //! @groupheader{Header file}
+  //!
+  //! @code
+  //! #include <jitsuen/kernel.hpp>
+  //! @endcode
+  //!
   //! @groupheader{Example}
-  //! @include doc/kernel/gain.cpp
+  //! @snippet{trimleft} doc/kernel/gain.cpp kernel
   inline constexpr int interface_version = 2;
 
   //! @ingroup jitsuen_kernels
@@ -41,6 +31,15 @@ namespace jsn
   //!
   //! A pixel is four bytes: red, green, blue, and alpha.
   //! The row `y` starts at `pixels + y * stride`.
+  //!
+  //! @groupheader{Header file}
+  //!
+  //! @code
+  //! #include <jitsuen/kernel.hpp>
+  //! @endcode
+  //!
+  //! @groupheader{Example}
+  //! @snippet{trimleft} doc/kernel/gain.cpp kernel
   struct frame
   {
     std::uint8_t* pixels; //!< First byte of the first row
@@ -51,6 +50,15 @@ namespace jsn
 
   //! @ingroup jitsuen_kernels
   //! @brief Named value passed to a kernel at each call
+  //!
+  //! @groupheader{Header file}
+  //!
+  //! @code
+  //! #include <jitsuen/kernel.hpp>
+  //! @endcode
+  //!
+  //! @groupheader{Example}
+  //! @snippet{trimleft} doc/kernel/gain.cpp kernel
   struct param
   {
     char const* name;  //!< Name of the parameter
@@ -62,8 +70,14 @@ namespace jsn
   //! @ingroup jitsuen_kernels
   //! @brief Description of a kernel
   //!
+  //! @groupheader{Header file}
+  //!
+  //! @code
+  //! #include <jitsuen/kernel.hpp>
+  //! @endcode
+  //!
   //! @groupheader{Example}
-  //! @include doc/kernel/gain.cpp
+  //! @snippet{trimleft} doc/kernel/gain.cpp kernel
   struct kernel
   {
     int          version; //!< Value of jsn::interface_version at the build of the kernel
@@ -83,45 +97,49 @@ namespace jsn
   };
 }
 
-//======================================================================================================================
-//! @defgroup jitsuen_jsn_isa JSN_ISA
-//! @ingroup jitsuen_kernels
-//! @brief Name of the instruction set a kernel is built for
-//======================================================================================================================
-
 //! @ingroup jitsuen_jsn_isa
 //!
 //! `JSN_ISA` is the string a kernel's source assigns to jsn::kernel::isa. Its default is
-//! `"generic"`. Each build of a kernel defines `JSN_ISA` as the name of its instruction set, so
-//! the libraries built from one source have distinct names.
+//! `"generic"`. Each kernel build defines `JSN_ISA` as the name of its instruction set, and
+//! the libraries built from the same source then have distinct names. A definition given before the
+//! header, such as the compiler option `-DJSN_ISA="avx2"`, replaces the default.
+//!
+//! @groupheader{Header file}
+//!
+//! @code
+//! #include <jitsuen/kernel.hpp>
+//! @endcode
 //!
 //! @groupheader{Example}
-//! @include doc/kernel/gain.cpp
+//! @snippet{trimleft} doc/kernel/gain.cpp kernel
 #if !defined(JSN_ISA)
 #define JSN_ISA "generic"
 #endif
 
-//======================================================================================================================
-//! @defgroup jitsuen_jsn_kernel JSN_KERNEL
-//! @ingroup jitsuen_kernels
-//! @brief Export of the description of a kernel
-//======================================================================================================================
-
 //! @ingroup jitsuen_jsn_kernel
 //!
 //! `JSN_KERNEL(k)` defines the function `jsn_describe`, with C linkage, which returns the address
-//! of `k`. The application reads the description of a loaded kernel through that function, so a
-//! kernel uses the macro once, at global scope.
+//! of `k`. The library exports that function, by `__declspec(dllexport)` on Windows and by the
+//! default visibility elsewhere. The application reads the description of a loaded kernel through
+//! that function, so a kernel uses the macro once, at global scope.
 //!
 //! Every object with static storage duration in a kernel, `k` included, must be
-//! constant-initialized. The application loads every kernel in its folder, and calls only the
-//! ones whose instruction set the processor supports. Dynamic initialization runs at load time, so
-//! it would execute the instructions of a kernel the processor cannot run.
+//! constant-initialized. The application loads every kernel in its folder, including those built
+//! for an instruction set the processor lacks. Dynamic initialization runs at load time, so it
+//! would execute the instructions of a kernel the processor cannot run.
 //!
-//! @param k Object of type jsn::kernel with static storage duration
+//! @groupheader{Header file}
+//!
+//! @code
+//! #include <jitsuen/kernel.hpp>
+//! @endcode
+//!
+//! **Parameters**
+//!
+//! * `k`: Object of type jsn::kernel with static storage duration.
 //!
 //! @groupheader{Example}
-//! @include doc/kernel/gain.cpp
+//! @snippet{trimleft} doc/kernel/gain.cpp kernel
 #if defined(_WIN32)
 #define JSN_KERNEL(k)                                                                              \
   extern "C" __declspec(dllexport) jsn::kernel const* jsn_describe() { return &(k); }

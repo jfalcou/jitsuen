@@ -1,16 +1,13 @@
 //======================================================================================================================
 /*
-  JITSUEN - Just In Time For The Show
-  Copyright : JITSUEN Project Contributors
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
-#define TTS_MAIN
+//! [kernel]
 #include <jitsuen/kernel.hpp>
-#include <tts/tts.hpp>
 
 #include <algorithm>
-#include <array>
 #include <cstdint>
 
 namespace
@@ -37,6 +34,12 @@ namespace
 }
 
 JSN_KERNEL(gain_kernel)
+//! [kernel]
+
+#define TTS_MAIN
+#include <tts/tts.hpp>
+
+#include <array>
 
 TTS_CASE("A kernel is called through its description")
 {

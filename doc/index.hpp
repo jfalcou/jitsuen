@@ -1,22 +1,112 @@
 //======================================================================================================================
 /*
-  JITSUEN - Just In Time For The Show
-  Copyright : JITSUEN Project Contributors
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
-//! @mainpage JITSUEN
+//! @mainpage Introduction
 //!
-//! Just In Time For The Show
+//! **JITSUEN** is a C++20 application for the live demonstration of image kernels, built with the
+//! [COPACABANA](https://jfalcou.github.io/copacabana/) CMake functions. It applies a kernel to a
+//! frame, displays the result, and times each call, so that two versions of an algorithm run one
+//! after the other on the same image in front of an audience. The frame comes from a camera, an
+//! image file, or a generator.
 //!
-//! @section start Getting started
+//! # Features
 //!
-//! @code
-//! #include <jitsuen/jitsuen.hpp>
+//! - **Kernels as plugins**: a kernel is a shared library built against the
+//!   [kernel interface](@ref jitsuen_kernels) of `<jitsuen/kernel.hpp>`. The application loads every
+//!   kernel in the folder `kernels` beside its executable.
+//! - **One kernel per instruction set**: the build compiles each kernel once per instruction set that
+//!   `JITSUEN_KERNEL_ISA` lists. On x86-64, the default list is SSE2, AVX2, and AVX-512, and the
+//!   application runs these variants on the processors that support them.
+//! - **Live sources**: a camera, an image file, or a generated frame, each flipped horizontally or
+//!   vertically on demand. A camera runs in any of its formats, and an image is a PNG or BMP file.
+//! - **Timing**: the time of each call, in milliseconds and in cycles per pixel, with a rolling graph
+//!   of both.
+//! - **Parameters**: the application shows a slider per kernel parameter. A slider keeps its value
+//!   when the next kernel or instruction set has a parameter of the same name.
+//!
+//! # Example
+//!
+//! A [kernel](@ref tutorial) computes an output frame from an input frame and its parameters, and
+//! the macro #JSN_KERNEL exports its description. This kernel multiplies every channel by a gain.
+//! Saved in the repository folder `kernels/`, it appears in the application's kernel menu as
+//! `gain`, with one entry per instruction set and a slider for the gain:
+//!
+//! @snippet{trimleft} doc/kernel/gain.cpp kernel
+//!
+//! # Installation
+//!
+//! The application builds from a clone of the repository:
+//!
+//! @code{.sh}
+//! cmake --preset gcc -DJITSUEN_BUILD_KERNELS=ON -DJITSUEN_BUILD_APPLICATION=ON
+//! cmake --build build/gcc --config Release --target jitsuen-app
+//! build/gcc/bin/Release/jitsuen
 //! @endcode
 //!
-//! @section install Installing
+//! The kernel interface can also be fetched by @ref setup-cpm "CPM" or by
+//! @ref setup-fetchcontent "FetchContent", or used as an @ref setup-install "installed package".
 //!
-//! @code{.cmake}
-//! CPMAddPackage(NAME JITSUEN GIT_REPOSITORY https://github.com/jfalcou/jitsuen GIT_TAG main)
+//! # Supported Compilers
+//!
+//! **JITSUEN** compiles as C++20 with one of these compilers:
+//!
+//! | Compiler | Minimum version |
+//! |---|---|
+//! | GCC | 15 |
+//! | Clang | 22 |
+//! | Apple Clang | macOS 15 default |
+//! | MSVC | Visual Studio 2022 |
+//! | clang-cl | Visual Studio 2022 |
+//!
+//! # Documentation
+//!
+//! Every **JITSUEN** entity is in the namespace @ref jsn.
+//!
+//! # Building and Testing
+//!
+//! @code{.sh}
+//! cmake -S . -B build -G Ninja
+//! cmake --build build --target jitsuen-test
+//! ctest --test-dir build
 //! @endcode
+//!
+//! The build takes @ref testing-options "CMake options", such as `JITSUEN_ENABLE_SANITIZERS`.
+//!
+//! # Contributing
+//!
+//! Bug reports and feature requests are filed as [issues](https://github.com/jfalcou/jitsuen/issues).
+//! Changes are submitted as pull requests, and a pull request follows the
+//! [contribution guide](@ref contributing).
+//!
+//! # License
+//!
+//! **JITSUEN** is distributed under the [Boost Software License,
+//! Version 1.0](https://opensource.org/licenses/BSL-1.0):
+//!
+//! ```text
+//! Boost Software License - Version 1.0 - August 17th, 2003
+//!
+//! Copyright : JITSUEN Project Contributors
+//!
+//! Permission is hereby granted, free of charge, to any person or organization obtaining a copy of
+//! the software and accompanying documentation covered by this license (the "Software") to use,
+//! reproduce, display, distribute, execute, and transmit the Software, and to prepare derivative
+//! works of the Software, and to permit third-parties to whom the Software is furnished to do so,
+//! all subject to the following:
+//!
+//! The copyright notices in the Software and this entire statement, including the above license
+//! grant, this restriction and the following disclaimer, must be included in all copies of the
+//! Software, in whole or in part, and all derivative works of the Software, unless such copies or
+//! derivative works are solely in the form of machine-executable object code generated by a source
+//! language processor.
+//!
+//! THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+//! BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE
+//! AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE
+//! SOFTWARE BE LIABLE FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+//! ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+//! SOFTWARE.
+//! ```

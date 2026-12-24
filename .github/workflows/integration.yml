@@ -1,6 +1,5 @@
 ##======================================================================================================================
-##  JITSUEN - Just In Time For The Show
-##  Copyright : JITSUEN Project Contributors
+##  SPDX-FileCopyrightText: JITSUEN Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 name: JITSUEN Integration Tests
@@ -15,7 +14,7 @@ concurrency:
 
 jobs:
   integration:
-    uses: jfalcou/copacabana/.github/workflows/integration.yml@a81599892878fef52e6e94b2ee3d40e8907edd80
+    uses: jfalcou/copacabana/.github/workflows/integration.yml@7cee1b4fbe0af95579dce8f39d92830383e9b51c
     with:
       project: jitsuen
       cxx-compiler: clang++
@@ -34,12 +33,12 @@ jobs:
       - name: Fetch current branch
         uses: actions/checkout@v7
 
-      ## The pins of cmake/dependencies.cmake, so that this job and CPM read the same versions. A package declared
-      ## there is cloned at its pin and installed into deps/prefix, where find_package looks for it.
       - name: Fetch copacabana and TTS at their pins, and install TTS
         shell: bash
         run: |
-          copa=$(sed -n 's/.*NAME COPACABANA.*GIT_TAG \([^ )]*\).*/\1/p' cmake/dependencies.cmake)
+          copa=$(awk '/NAME COPACABANA/ { found = 1 }
+                      found && /GIT_TAG/ { sub(/.*GIT_TAG[ \t]+/, ""); sub(/[ \t)].*/, ""); print; exit }' \
+                 cmake/dependencies.cmake)
           tts=$(sed -n '/NAME TTS/,/)/s/.*GIT_TAG \([^ )]*\).*/\1/p' cmake/dependencies.cmake)
           test -n "$copa" && test -n "$tts"
           git clone --quiet https://github.com/jfalcou/copacabana deps/copacabana
@@ -49,7 +48,6 @@ jobs:
           cmake -S deps/tts -B deps/tts/build -G Ninja -DTTS_BUILD_TEST=OFF -DTTS_BUILD_DOCUMENTATION=OFF -DTTS_QUIET=ON
           cmake --install deps/tts/build --prefix "$PWD/deps/prefix"
 
-      ## No _deps directory afterwards: CPM ran nothing.
       - name: Configure with the dependencies from the environment
         shell: bash
         run: |

@@ -1,7 +1,6 @@
 //======================================================================================================================
 /*
-  JITSUEN - Just In Time For The Show
-  Copyright : JITSUEN Project Contributors
+  SPDX-FileCopyrightText: JITSUEN Project Contributors
   SPDX-License-Identifier: BSL-1.0
 */
 //======================================================================================================================
@@ -9,10 +8,8 @@
 
 #include <iostream>
 
-int main()
-{
-  std::cout << "jitsuen ";
-  std::cout << jsn::version << "\n";
+static_assert(jsn::version_type {0, 9} < jsn::version_type {1, 0});
+static_assert(jsn::version_type {1, 2} == jsn::version_type {1, 2});
+static_assert(jsn::version >= jsn::version_type {0, 1});
 
-  return jsn::version.empty() ? 1 : 0;
-}
+int main() { std::cout << "jitsuen " << jsn::version.major << '.' << jsn::version.minor << "\n"; }

@@ -1,6 +1,5 @@
 ##======================================================================================================================
-##  JITSUEN - Just In Time For The Show
-##  Copyright : JITSUEN Project Contributors
+##  SPDX-FileCopyrightText: JITSUEN Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 cmake_minimum_required(VERSION 3.24)
@@ -21,9 +20,9 @@ copa_project_version(
   REPOSITORY https://github.com/jfalcou/jitsuen)
 
 ##======================================================================================================================
-## Options, each remembered for the summary below
+## Options, each recorded for the summary below
 ##======================================================================================================================
-copa_add_option(JITSUEN_BUILD_TEST "Build tests for JITSUEN" ON LABEL "Unit tests")
+copa_add_option(JITSUEN_BUILD_TEST "Build tests for JITSUEN" ${PROJECT_IS_TOP_LEVEL} LABEL "Unit tests")
 copa_add_option(JITSUEN_BUILD_KERNELS "Build the kernels of JITSUEN" OFF LABEL "Kernels")
 copa_add_option(JITSUEN_BUILD_APPLICATION "Build the application of JITSUEN" OFF LABEL "Application")
 copa_add_option(JITSUEN_BUILD_DOCUMENTATION "Build Doxygen for JITSUEN" OFF LABEL "Doxygen")
@@ -35,7 +34,6 @@ copa_add_option(JITSUEN_EXTERNAL_DEPENDENCIES "Take dependencies from the enviro
                 LABEL "External dependencies")
 
 if(JITSUEN_BUILD_TEST)
-  ## Where a package declared in dependencies.cmake is fetched: the option exists here and not before.
   jitsuen_get_package(TTS)
 endif()
 
@@ -43,10 +41,6 @@ if(JITSUEN_BUILD_TEST OR JITSUEN_BUILD_KERNELS OR JITSUEN_BUILD_APPLICATION)
   include(${PROJECT_SOURCE_DIR}/cmake/compiler.cmake)
 endif()
 
-##======================================================================================================================
-## Summary Display, which the QUIET option of the project silences on its own. QUIET_OPTION is for the calls
-## below.
-##======================================================================================================================
 copa_show_options()
 
 if(NOT JITSUEN_QUIET)
@@ -106,15 +100,14 @@ if(JITSUEN_BUILD_TEST)
     copa_setup_sanitizers(jitsuen_tests ENABLE_ASAN ENABLE_UBSAN)
   endif()
 
+  include(CTest)
   enable_testing()
   add_subdirectory(test)
 
-  # After the test targets exist, so the coverage targets can depend on them
   if(JITSUEN_ENABLE_COVERAGE)
     copa_setup_coverage(jitsuen_tests)
   endif()
 
-  # clang only: -fproc-stat-report is its flag. After the test targets, as the measurement rebuilds them.
   if(JITSUEN_COMPILE_COST)
     copa_setup_compile_cost(jitsuen_tests)
   endif()

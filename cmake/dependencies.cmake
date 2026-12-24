@@ -1,6 +1,5 @@
 ##======================================================================================================================
-##  JITSUEN - Just In Time For The Show
-##  Copyright : JITSUEN Project Contributors
+##  SPDX-FileCopyrightText: JITSUEN Project Contributors
 ##  SPDX-License-Identifier: BSL-1.0
 ##======================================================================================================================
 
@@ -27,18 +26,16 @@ if(JITSUEN_EXTERNAL_DEPENDENCIES)
   return()
 endif()
 
-##======================================================================================================================
-## CPM is vendored: the download bootstrap reports nothing on a failure and leaves an empty file.
-##======================================================================================================================
 include(${CMAKE_CURRENT_LIST_DIR}/CPM.cmake)
 
 ##======================================================================================================================
 ## Retrieve dependencies
-##
-## This file runs before the project can declare an option, copa_add_option arriving with copacabana, so a package
-## wanted only under an option is declared here and fetched after the options, in CMakeLists.txt.
 ##======================================================================================================================
-CPMAddPackage(NAME COPACABANA GITHUB_REPOSITORY jfalcou/copacabana GIT_TAG a81599892878fef52e6e94b2ee3d40e8907edd80)
+CPMAddPackage(
+  NAME COPACABANA
+  GITHUB_REPOSITORY jfalcou/copacabana
+  VERSION 10.1.0
+  GIT_TAG 7cee1b4fbe0af95579dce8f39d92830383e9b51c)
 
 CPMDeclarePackage(
   TTS
